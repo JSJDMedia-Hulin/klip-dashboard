@@ -1,13 +1,21 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1505381,
+  "GAUGE_VALUE": 1513031,
   "COLLECTED": 1264366,
   "GOAL": 1400000,
   "DAILY": [
     [
       "David Lusby",
       15300
+    ],
+    [
+      "Kathy Dowdy",
+      10000
+    ],
+    [
+      "Jeff Kitchen",
+      7650
     ],
     [
       "Blake Ladd",
@@ -18,16 +26,16 @@
       6760
     ]
   ],
-  "DAILY_TOTAL": 29610,
+  "DAILY_TOTAL": 47260,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 29610,
+      "value": 47260,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 29610,
+      "value": 47260,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +45,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Kathy Dowdy",
+      10000
+    ],
+    [
+      "Jeff Kitchen",
+      7650
+    ],
     [
       "Alex Wing",
       6760
@@ -51,16 +67,24 @@
     ]
   ],
   "OPPS": [
+    "Michelle Troupe",
     "Geoffrey Forneret",
     "Brendan Welsh",
     "Stacey Anderson",
-    "Armand Le Roux",
-    "Lilly Wang"
+    "Armand Le Roux"
   ],
   "TOP": [
     [
       "David Lusby",
       15300
+    ],
+    [
+      "Kathy Dowdy",
+      10000
+    ],
+    [
+      "Jeff Kitchen",
+      7650
     ],
     [
       "Blake Ladd",
