@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1518131,
+  "GAUGE_VALUE": 1523131,
   "COLLECTED": 1272091,
   "GOAL": 1400000,
   "DAILY": [
@@ -28,18 +28,26 @@
     [
       "Brice Purkeypile",
       5100
+    ],
+    [
+      "Armand Le Roux",
+      2500
+    ],
+    [
+      "Oscar Tavares",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 52360,
+  "DAILY_TOTAL": 57360,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 52360,
+      "value": 57360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 52360,
+      "value": 57360,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +57,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Oscar Tavares",
+      2500
+    ],
+    [
+      "Armand Le Roux",
+      2500
+    ],
     [
       "Brice Purkeypile",
       5100
@@ -60,22 +76,14 @@
     [
       "Jeff Kitchen",
       7650
-    ],
-    [
-      "Alex Wing",
-      6760
-    ],
-    [
-      "David Lusby",
-      15300
     ]
   ],
   "OPPS": [
+    "Orlando Apodaca",
+    "Armand Le Roux",
+    "Oscar Tavares",
     "Michelle Troupe",
-    "Brice Purkeypile",
-    "William Zalstein",
-    "Stacey Anderson",
-    "Michelle Troupe"
+    "Brice Purkeypile"
   ],
   "TOP": [
     [
