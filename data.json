@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1513031,
+  "GAUGE_VALUE": 1518131,
   "COLLECTED": 1272091,
   "GOAL": 1400000,
   "DAILY": [
@@ -24,18 +24,22 @@
     [
       "Alex Wing",
       6760
+    ],
+    [
+      "Brice Purkeypile",
+      5100
     ]
   ],
-  "DAILY_TOTAL": 47260,
+  "DAILY_TOTAL": 52360,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 47260,
+      "value": 52360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 47260,
+      "value": 52360,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Brice Purkeypile",
+      5100
+    ],
     [
       "Kathy Dowdy",
       10000
@@ -60,18 +68,14 @@
     [
       "David Lusby",
       15300
-    ],
-    [
-      "Blake Ladd",
-      7550
     ]
   ],
   "OPPS": [
+    "Michelle Troupe",
+    "Brice Purkeypile",
     "William Zalstein",
     "Stacey Anderson",
-    "Michelle Troupe",
-    "Geoffrey Forneret",
-    "Brendan Welsh"
+    "Michelle Troupe"
   ],
   "TOP": [
     [
