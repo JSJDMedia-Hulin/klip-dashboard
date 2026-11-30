@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1506271,
-  "COLLECTED": 1255316,
+  "GAUGE_VALUE": 1513031,
+  "COLLECTED": 1264366,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -12,18 +12,22 @@
     [
       "Blake Ladd",
       7550
+    ],
+    [
+      "Alex Wing",
+      6760
     ]
   ],
-  "DAILY_TOTAL": 22850,
+  "DAILY_TOTAL": 29610,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 22850,
+      "value": 29610,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 22850,
+      "value": 29610,
       "accent": "#a77bff"
     },
     {
@@ -34,6 +38,10 @@
   ],
   "LAST5": [
     [
+      "Alex Wing",
+      6760
+    ],
+    [
       "David Lusby",
       15300
     ],
@@ -43,11 +51,11 @@
     ]
   ],
   "OPPS": [
+    "Geoffrey Forneret",
     "Brendan Welsh",
     "Stacey Anderson",
     "Armand Le Roux",
-    "Lilly Wang",
-    "Stacey Anderson"
+    "Lilly Wang"
   ],
   "TOP": [
     [
@@ -57,6 +65,10 @@
     [
       "Blake Ladd",
       7550
+    ],
+    [
+      "Alex Wing",
+      6760
     ]
   ],
   "BANNER": null,
