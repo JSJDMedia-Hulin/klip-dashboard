@@ -9,44 +9,23 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 128360,
+      "value": 0,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 50360,
+      "value": 0,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 78000,
+      "value": 0,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [],
   "OPPS": [],
-  "TOP": [
-    [
-      "Aaron Allen",
-      78000
-    ],
-    [
-      "William Zalstein",
-      14500
-    ],
-    [
-      "Chad Richart",
-      8460
-    ],
-    [
-      "Jeff Kitchen",
-      7650
-    ],
-    [
-      "Kathy Dowdy",
-      5000
-    ]
-  ],
+  "TOP": [],
   "BANNER": {
     "label": "To Go for Tuesday Off!",
     "toGo": -143561,
