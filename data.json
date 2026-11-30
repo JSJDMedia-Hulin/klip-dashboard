@@ -36,9 +36,13 @@
     [
       "Oscar Tavares",
       2500
+    ],
+    [
+      "Mark Hammonds",
+      1250
     ]
   ],
-  "DAILY_TOTAL": 57360,
+  "DAILY_TOTAL": 58610,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -79,11 +83,11 @@
     ]
   ],
   "OPPS": [
+    "Liam Bayly",
+    "Orlando Apodaca",
     "Orlando Apodaca",
     "Armand Le Roux",
-    "Oscar Tavares",
-    "Michelle Troupe",
-    "Brice Purkeypile"
+    "Oscar Tavares"
   ],
   "TOP": [
     [
