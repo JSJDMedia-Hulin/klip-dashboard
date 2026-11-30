@@ -1,20 +1,29 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1483421,
-  "COLLECTED": 1224891,
+  "GAUGE_VALUE": 1506271,
+  "COLLECTED": 1255316,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "David Lusby",
+      15300
+    ],
+    [
+      "Blake Ladd",
+      7550
+    ]
+  ],
+  "DAILY_TOTAL": 22850,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 0,
+      "value": 22850,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 0,
+      "value": 22850,
       "accent": "#a77bff"
     },
     {
@@ -23,14 +32,33 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "David Lusby",
+      15300
+    ],
+    [
+      "Blake Ladd",
+      7550
+    ]
+  ],
   "OPPS": [
+    "Lilly Wang",
+    "Stacey Anderson",
     "Troy LoCoco",
     "Jeff Kitchen",
-    "Alan Zickefoose",
-    "Robbie Carter"
+    "Alan Zickefoose"
   ],
-  "TOP": [],
+  "TOP": [
+    [
+      "David Lusby",
+      15300
+    ],
+    [
+      "Blake Ladd",
+      7550
+    ]
+  ],
   "BANNER": null,
   "GAUGE_YELLOW": 1425140,
   "COLLECTED_YELLOW": 1180351,
