@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1558031,
+  "GAUGE_VALUE": 1562031,
   "COLLECTED": 1273341,
   "GOAL": 1400000,
   "DAILY": [
@@ -39,6 +39,10 @@
     ],
     [
       "Armand Le Roux",
+      4000
+    ],
+    [
+      "Brittany Jackson",
       2500
     ],
     [
@@ -46,16 +50,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 92260,
+  "DAILY_TOTAL": 96260,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 92260,
+      "value": 96260,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 92260,
+      "value": 96260,
       "accent": "#a77bff"
     },
     {
@@ -65,6 +69,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Brittany Jackson",
+      2500
+    ],
+    [
+      "Armand Le Roux",
+      1500
+    ],
     [
       "Troy LoCoco",
       16200
@@ -76,14 +88,6 @@
     [
       "Oscar Tavares",
       2500
-    ],
-    [
-      "Armand Le Roux",
-      2500
-    ],
-    [
-      "Brice Purkeypile",
-      5100
     ]
   ],
   "OPPS": [
