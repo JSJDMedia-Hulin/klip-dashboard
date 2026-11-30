@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1523131,
+  "GAUGE_VALUE": 1524381,
   "COLLECTED": 1272091,
   "GOAL": 1400000,
   "DAILY": [
@@ -42,12 +42,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 57360,
+      "value": 58610,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 57360,
+      "value": 58610,
       "accent": "#a77bff"
     },
     {
@@ -57,6 +57,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Mark Hammonds",
+      1250
+    ],
     [
       "Oscar Tavares",
       2500
@@ -72,10 +76,6 @@
     [
       "Kathy Dowdy",
       10000
-    ],
-    [
-      "Jeff Kitchen",
-      7650
     ]
   ],
   "OPPS": [
