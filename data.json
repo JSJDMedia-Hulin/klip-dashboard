@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1541831,
+  "GAUGE_VALUE": 1558031,
   "COLLECTED": 1273341,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Dustin Stenta",
       18700
+    ],
+    [
+      "Troy LoCoco",
+      16200
     ],
     [
       "David Lusby",
@@ -42,16 +46,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 76060,
+  "DAILY_TOTAL": 92260,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 76060,
+      "value": 92260,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 76060,
+      "value": 92260,
       "accent": "#a77bff"
     },
     {
@@ -61,6 +65,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Troy LoCoco",
+      16200
+    ],
     [
       "Dustin Stenta",
       18700
@@ -76,10 +84,6 @@
     [
       "Brice Purkeypile",
       5100
-    ],
-    [
-      "Kathy Dowdy",
-      10000
     ]
   ],
   "OPPS": [
@@ -95,6 +99,10 @@
       18700
     ],
     [
+      "Troy LoCoco",
+      16200
+    ],
+    [
       "David Lusby",
       15300
     ],
@@ -105,10 +113,6 @@
     [
       "Jeff Kitchen",
       7650
-    ],
-    [
-      "Blake Ladd",
-      7550
     ]
   ],
   "BANNER": null,
