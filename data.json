@@ -2,7 +2,7 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 33100,
-  "COLLECTED": 14500,
+  "COLLECTED": 96456,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -10,11 +10,11 @@
       17000
     ],
     [
-      "Jeff Kitchen",
-      3500
+      "Seth Dyson",
+      7000
     ],
     [
-      "Seth Dyson",
+      "Jeff Kitchen",
       3500
     ],
     [
@@ -34,7 +34,7 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 33100,
+  "DAILY_TOTAL": 36600,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 129360,
+      "value": 132860,
       "accent": "#a77bff"
     },
     {
@@ -75,11 +75,11 @@
     ]
   ],
   "OPPS": [
-    "Orlando Apodaca",
-    "Derek Rosenberg",
-    "Orlando Apodaca",
-    "Liam Bayly",
-    "Derek Rosenberg"
+    "Seth Dyson",
+    "Troy LoCoco",
+    "William Zalstein",
+    "Kathy Dowdy",
+    "Orlando Apodaca"
   ],
   "TOP": [
     [
