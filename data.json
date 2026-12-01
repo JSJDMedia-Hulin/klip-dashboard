@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 48600,
+  "GAUGE_VALUE": 55100,
   "COLLECTED": 113760,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,8 +22,16 @@
       6000
     ],
     [
+      "Mark Hammonds",
+      5500
+    ],
+    [
       "Jeff Kitchen",
       3500
+    ],
+    [
+      "Dustin Stenta",
+      3250
     ],
     [
       "William Zalstein",
@@ -34,19 +42,15 @@
       2500
     ],
     [
-      "Mark Hammonds",
-      2250
-    ],
-    [
       "Brendan Welsh",
       1500
     ]
   ],
-  "DAILY_TOTAL": 48600,
+  "DAILY_TOTAL": 55100,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 144860,
+      "value": 151360,
       "accent": "#38e1ff"
     },
     {
@@ -56,11 +60,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 12000,
+      "value": 18500,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Dustin Stenta",
+      3250
+    ],
     [
       "Aaron Allen",
       6000
@@ -76,23 +84,19 @@
     [
       "Maddie Rife",
       2500
-    ],
-    [
-      "Alan Zickefoose",
-      17000
     ]
   ],
   "OPPS": [
+    "Alan Zickefoose",
     "Juan Pena",
     "Seth Dyson",
     "Troy LoCoco",
-    "William Zalstein",
-    "Kathy Dowdy"
+    "William Zalstein"
   ],
   "TOP": [
     [
       "Dustin Stenta",
-      18700
+      21950
     ],
     [
       "Alan Zickefoose",
