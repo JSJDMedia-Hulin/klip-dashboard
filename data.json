@@ -1,12 +1,16 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 8600,
+  "GAUGE_VALUE": 12100,
   "COLLECTED": 1500,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Jeff Kitchen",
+      3500
+    ],
+    [
+      "Seth Dyson",
       3500
     ],
     [
@@ -18,16 +22,16 @@
       2250
     ]
   ],
-  "DAILY_TOTAL": 8600,
+  "DAILY_TOTAL": 12100,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 104860,
+      "value": 108360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 104860,
+      "value": 108360,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Seth Dyson",
+      3500
+    ],
     [
       "William Zalstein",
       2850
@@ -51,11 +59,11 @@
     ]
   ],
   "OPPS": [
+    "Liam Bayly",
     "Brendan Welsh",
     "Justin Vucina",
     "Blake Ladd",
-    "Liam Bayly",
-    "Scott Busenbark"
+    "Liam Bayly"
   ],
   "TOP": [
     [
