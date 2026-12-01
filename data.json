@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 31600,
+  "GAUGE_VALUE": 33100,
   "COLLECTED": 14500,
   "GOAL": 1400000,
   "DAILY": [
@@ -28,18 +28,22 @@
     [
       "Mark Hammonds",
       2250
+    ],
+    [
+      "Brendan Welsh",
+      1500
     ]
   ],
-  "DAILY_TOTAL": 31600,
+  "DAILY_TOTAL": 33100,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 127860,
+      "value": 129360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 127860,
+      "value": 129360,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Brendan Welsh",
+      1500
+    ],
     [
       "Maddie Rife",
       2500
@@ -64,10 +72,6 @@
     [
       "William Zalstein",
       2850
-    ],
-    [
-      "Mark Hammonds",
-      2250
     ]
   ],
   "OPPS": [
