@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 12100,
+  "GAUGE_VALUE": 29100,
   "COLLECTED": 1500,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Alan Zickefoose",
+      17000
+    ],
     [
       "Jeff Kitchen",
       3500
@@ -22,16 +26,16 @@
       2250
     ]
   ],
-  "DAILY_TOTAL": 12100,
+  "DAILY_TOTAL": 29100,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 108360,
+      "value": 125360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 108360,
+      "value": 125360,
       "accent": "#a77bff"
     },
     {
@@ -41,6 +45,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alan Zickefoose",
+      17000
+    ],
     [
       "Seth Dyson",
       3500
@@ -59,16 +67,20 @@
     ]
   ],
   "OPPS": [
+    "Derek Rosenberg",
     "Liam Bayly",
     "Brendan Welsh",
     "Justin Vucina",
-    "Blake Ladd",
-    "Liam Bayly"
+    "Blake Ladd"
   ],
   "TOP": [
     [
       "Dustin Stenta",
       18700
+    ],
+    [
+      "Alan Zickefoose",
+      17000
     ],
     [
       "Troy LoCoco",
@@ -81,10 +93,6 @@
     [
       "Jeff Kitchen",
       11150
-    ],
-    [
-      "Kathy Dowdy",
-      10000
     ]
   ],
   "BANNER": null,
