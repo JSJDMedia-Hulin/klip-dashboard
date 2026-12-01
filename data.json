@@ -1,20 +1,25 @@
 {
-  "GAUGE_TARGET": 1501500,
+  "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 0,
+  "GAUGE_VALUE": 3500,
   "COLLECTED": 0,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Jeff Kitchen",
+      3500
+    ]
+  ],
+  "DAILY_TOTAL": 3500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 96260,
+      "value": 99760,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 96260,
+      "value": 99760,
       "accent": "#a77bff"
     },
     {
@@ -23,8 +28,15 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
-  "OPPS": [],
+  "LAST5": [
+    [
+      "Jeff Kitchen",
+      3500
+    ]
+  ],
+  "OPPS": [
+    "Scott Busenbark"
+  ],
   "TOP": [
     [
       "Dustin Stenta",
@@ -39,16 +51,16 @@
       15300
     ],
     [
-      "Kathy Dowdy",
-      10000
+      "Jeff Kitchen",
+      11150
     ],
     [
-      "Jeff Kitchen",
-      7650
+      "Kathy Dowdy",
+      10000
     ]
   ],
   "BANNER": null,
-  "GAUGE_YELLOW": 1425140,
-  "COLLECTED_YELLOW": 1180351,
+  "GAUGE_YELLOW": 1644500,
+  "COLLECTED_YELLOW": 1400000,
   "COLLECTED_MAX": 1600645
 }
