@@ -1,25 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 3500,
+  "GAUGE_VALUE": 5750,
   "COLLECTED": 0,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Jeff Kitchen",
       3500
+    ],
+    [
+      "Mark Hammonds",
+      2250
     ]
   ],
-  "DAILY_TOTAL": 3500,
+  "DAILY_TOTAL": 5750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 99760,
+      "value": 102010,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 99760,
+      "value": 102010,
       "accent": "#a77bff"
     },
     {
@@ -30,11 +34,16 @@
   ],
   "LAST5": [
     [
+      "Mark Hammonds",
+      2250
+    ],
+    [
       "Jeff Kitchen",
       3500
     ]
   ],
   "OPPS": [
+    "Justin Vucina",
     "Blake Ladd",
     "Liam Bayly",
     "Scott Busenbark"
