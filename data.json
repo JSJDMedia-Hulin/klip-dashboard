@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 29100,
+  "GAUGE_VALUE": 31600,
   "COLLECTED": 14500,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,20 +22,24 @@
       2850
     ],
     [
+      "Maddie Rife",
+      2500
+    ],
+    [
       "Mark Hammonds",
       2250
     ]
   ],
-  "DAILY_TOTAL": 29100,
+  "DAILY_TOTAL": 31600,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 125360,
+      "value": 127860,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 125360,
+      "value": 127860,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Maddie Rife",
+      2500
+    ],
     [
       "Alan Zickefoose",
       17000
@@ -60,18 +68,14 @@
     [
       "Mark Hammonds",
       2250
-    ],
-    [
-      "Jeff Kitchen",
-      3500
     ]
   ],
   "OPPS": [
     "Orlando Apodaca",
-    "Liam Bayly",
     "Derek Rosenberg",
+    "Orlando Apodaca",
     "Liam Bayly",
-    "Brendan Welsh"
+    "Derek Rosenberg"
   ],
   "TOP": [
     [
