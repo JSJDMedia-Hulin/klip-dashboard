@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 36600,
+  "GAUGE_VALUE": 48600,
   "COLLECTED": 113760,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,14 @@
     [
       "Seth Dyson",
       7000
+    ],
+    [
+      "Aaron Allen",
+      6000
+    ],
+    [
+      "Coleman Perret",
+      6000
     ],
     [
       "Jeff Kitchen",
@@ -34,11 +42,11 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 36600,
+  "DAILY_TOTAL": 48600,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 132860,
+      "value": 144860,
       "accent": "#38e1ff"
     },
     {
@@ -48,11 +56,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 0,
+      "value": 12000,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Aaron Allen",
+      6000
+    ],
     [
       "Seth Dyson",
       3500
@@ -68,10 +80,6 @@
     [
       "Alan Zickefoose",
       17000
-    ],
-    [
-      "Seth Dyson",
-      3500
     ]
   ],
   "OPPS": [
