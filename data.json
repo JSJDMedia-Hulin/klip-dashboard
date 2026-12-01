@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 5750,
-  "COLLECTED": 0,
+  "GAUGE_VALUE": 8600,
+  "COLLECTED": 1500,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -10,20 +10,24 @@
       3500
     ],
     [
+      "William Zalstein",
+      2850
+    ],
+    [
       "Mark Hammonds",
       2250
     ]
   ],
-  "DAILY_TOTAL": 5750,
+  "DAILY_TOTAL": 8600,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 102010,
+      "value": 104860,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 102010,
+      "value": 104860,
       "accent": "#a77bff"
     },
     {
@@ -34,6 +38,10 @@
   ],
   "LAST5": [
     [
+      "William Zalstein",
+      2850
+    ],
+    [
       "Mark Hammonds",
       2250
     ],
@@ -43,6 +51,7 @@
     ]
   ],
   "OPPS": [
+    "Brendan Welsh",
     "Justin Vucina",
     "Blake Ladd",
     "Liam Bayly",
