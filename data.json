@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 33100,
+  "GAUGE_VALUE": 36600,
   "COLLECTED": 96456,
   "GOAL": 1400000,
   "DAILY": [
@@ -38,7 +38,7 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 129360,
+      "value": 132860,
       "accent": "#38e1ff"
     },
     {
@@ -54,6 +54,10 @@
   ],
   "LAST5": [
     [
+      "Seth Dyson",
+      3500
+    ],
+    [
       "Brendan Welsh",
       1500
     ],
@@ -68,10 +72,6 @@
     [
       "Seth Dyson",
       3500
-    ],
-    [
-      "William Zalstein",
-      2850
     ]
   ],
   "OPPS": [
