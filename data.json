@@ -87,11 +87,11 @@
     ]
   ],
   "OPPS": [
+    "Lori Zapata",
     "Alan Zickefoose",
     "Juan Pena",
     "Seth Dyson",
-    "Troy LoCoco",
-    "William Zalstein"
+    "Troy LoCoco"
   ],
   "TOP": [
     [
@@ -115,7 +115,14 @@
       11150
     ]
   ],
-  "BANNER": null,
+  "BANNER": {
+    "label": "To Go for Holiday Work From Home!",
+    "toGo": 1344900,
+    "value": 105100,
+    "goal": 1450000,
+    "yellow": 1200000,
+    "max": 1800000
+  },
   "GAUGE_YELLOW": 1644500,
   "COLLECTED_YELLOW": 1400000,
   "COLLECTED_MAX": 1600645
