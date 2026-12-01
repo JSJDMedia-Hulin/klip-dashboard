@@ -1,56 +1,11 @@
 {
   "GAUGE_TARGET": 1501500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1562031,
-  "COLLECTED": 1275841,
+  "GAUGE_VALUE": 0,
+  "COLLECTED": 0,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Dustin Stenta",
-      18700
-    ],
-    [
-      "Troy LoCoco",
-      16200
-    ],
-    [
-      "David Lusby",
-      15300
-    ],
-    [
-      "Kathy Dowdy",
-      10000
-    ],
-    [
-      "Jeff Kitchen",
-      7650
-    ],
-    [
-      "Blake Ladd",
-      7550
-    ],
-    [
-      "Alex Wing",
-      6760
-    ],
-    [
-      "Brice Purkeypile",
-      5100
-    ],
-    [
-      "Armand Le Roux",
-      4000
-    ],
-    [
-      "Brittany Jackson",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ]
-  ],
-  "DAILY_TOTAL": 96260,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -68,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Brittany Jackson",
-      2500
-    ],
-    [
-      "Armand Le Roux",
-      1500
-    ],
-    [
-      "Troy LoCoco",
-      16200
-    ],
-    [
-      "Dustin Stenta",
-      18700
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ]
-  ],
-  "OPPS": [
-    "Orlando Apodaca",
-    "Jeremy Reynolds",
-    "Juan Pena",
-    "Hart Probst",
-    "Liam Bayly"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Dustin Stenta",
