@@ -14,6 +14,10 @@
       15000
     ],
     [
+      "Alex Wing",
+      12000
+    ],
+    [
       "Aaron Allen",
       10000
     ],
@@ -24,10 +28,6 @@
     [
       "David Lusby",
       4800
-    ],
-    [
-      "Alex Wing",
-      3500
     ],
     [
       "Lilly Wang",
@@ -50,7 +50,7 @@
       2450
     ]
   ],
-  "DAILY_TOTAL": 73700,
+  "DAILY_TOTAL": 82200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -91,11 +91,11 @@
     ]
   ],
   "OPPS": [
-    "Michelle Troupe",
-    "Liam Bayly",
-    "Lori Zapata",
     "Michelle Brady",
-    "Kathy Dowdy"
+    "Robbie Carter",
+    "Geoffrey Forneret",
+    "Michelle Troupe",
+    "Liam Bayly"
   ],
   "TOP": [
     [
