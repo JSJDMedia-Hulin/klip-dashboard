@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 143500,
+  "GAUGE_VALUE": 156800,
   "COLLECTED": 192464,
   "GOAL": 1400000,
   "DAILY": [
@@ -20,6 +20,10 @@
     [
       "Seth Dyson",
       10000
+    ],
+    [
+      "David Lusby",
+      4800
     ],
     [
       "Alex Wing",
@@ -46,16 +50,16 @@
       2450
     ]
   ],
-  "DAILY_TOTAL": 68900,
+  "DAILY_TOTAL": 73700,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 239760,
+      "value": 253060,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 201260,
+      "value": 214560,
       "accent": "#a77bff"
     },
     {
@@ -65,6 +69,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      8500
+    ],
+    [
+      "David Lusby",
+      4800
+    ],
     [
       "Troy LoCoco",
       2450
@@ -76,22 +88,14 @@
     [
       "Stacey Anderson",
       2750
-    ],
-    [
-      "William Zalstein",
-      5000
-    ],
-    [
-      "Alex Wing",
-      3500
     ]
   ],
   "OPPS": [
+    "Michelle Troupe",
     "Liam Bayly",
     "Lori Zapata",
     "Michelle Brady",
-    "Kathy Dowdy",
-    "Seth Dyson"
+    "Kathy Dowdy"
   ],
   "TOP": [
     [
@@ -107,18 +111,18 @@
       21950
     ],
     [
-      "William Zalstein",
-      19800
+      "David Lusby",
+      20100
     ],
     [
-      "Troy LoCoco",
-      18650
+      "William Zalstein",
+      19800
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1256500,
-    "value": 193500,
+    "toGo": 1243200,
+    "value": 206800,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
