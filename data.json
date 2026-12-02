@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 121050,
+  "GAUGE_VALUE": 141050,
   "COLLECTED": 188839,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,14 @@
     [
       "Blake Ladd",
       15000
+    ],
+    [
+      "Aaron Allen",
+      10000
+    ],
+    [
+      "Seth Dyson",
+      10000
     ],
     [
       "Alex Wing",
@@ -34,11 +42,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 46450,
+  "DAILY_TOTAL": 66450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 217310,
+      "value": 237310,
       "accent": "#38e1ff"
     },
     {
@@ -54,6 +62,10 @@
   ],
   "LAST5": [
     [
+      "Aaron Allen",
+      10000
+    ],
+    [
       "Stacey Anderson",
       2750
     ],
@@ -68,18 +80,14 @@
     [
       "William Zalstein",
       11950
-    ],
-    [
-      "Blake Ladd",
-      15000
     ]
   ],
   "OPPS": [
+    "Scott Busenbark",
+    "Troy LoCoco",
     "Liam Bayly",
     "Derek Rosenberg",
-    "Michelle Brady",
-    "Derek Rosenberg",
-    "Chad Richart"
+    "Michelle Brady"
   ],
   "TOP": [
     [
