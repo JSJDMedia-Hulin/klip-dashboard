@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 161425,
+  "GAUGE_VALUE": 173425,
   "COLLECTED": 192464,
   "GOAL": 1400000,
   "DAILY": [
@@ -16,6 +16,10 @@
     [
       "Alex Wing",
       14125
+    ],
+    [
+      "Sara Williams",
+      12000
     ],
     [
       "Aaron Allen",
@@ -54,11 +58,11 @@
       2450
     ]
   ],
-  "DAILY_TOTAL": 86825,
+  "DAILY_TOTAL": 98825,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 257685,
+      "value": 269685,
       "accent": "#38e1ff"
     },
     {
@@ -74,6 +78,10 @@
   ],
   "LAST5": [
     [
+      "Sara Williams",
+      12000
+    ],
+    [
       "Alex Wing",
       10625
     ],
@@ -88,18 +96,14 @@
     [
       "Troy LoCoco",
       2450
-    ],
-    [
-      "Aaron Allen",
-      10000
     ]
   ],
   "OPPS": [
+    "Maria Hamidi",
     "Lilly Wang",
     "Michelle Brady",
     "Robbie Carter",
-    "Geoffrey Forneret",
-    "Michelle Troupe"
+    "Geoffrey Forneret"
   ],
   "TOP": [
     [
