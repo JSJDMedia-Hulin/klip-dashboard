@@ -56,7 +56,7 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 18500,
+      "value": 38500,
       "accent": "#ffb547"
     }
   ],
@@ -83,11 +83,11 @@
     ]
   ],
   "OPPS": [
+    "Michelle Brady",
     "Scott Busenbark",
     "Troy LoCoco",
     "Liam Bayly",
-    "Derek Rosenberg",
-    "Michelle Brady"
+    "Derek Rosenberg"
   ],
   "TOP": [
     [
@@ -113,8 +113,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1278950,
-    "value": 171050,
+    "toGo": 1258950,
+    "value": 191050,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
