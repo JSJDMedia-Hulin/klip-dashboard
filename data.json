@@ -1,25 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 77600,
+  "GAUGE_VALUE": 80100,
   "COLLECTED": 115601,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Lilly Wang",
       3000
+    ],
+    [
+      "Robbie Carter",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 3000,
+  "DAILY_TOTAL": 5500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 173860,
+      "value": 176360,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 155360,
+      "value": 157860,
       "accent": "#a77bff"
     },
     {
@@ -29,6 +33,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Robbie Carter",
+      2500
+    ],
     [
       "Lilly Wang",
       3000
@@ -61,8 +69,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1322400,
-    "value": 127600,
+    "toGo": 1319900,
+    "value": 130100,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
