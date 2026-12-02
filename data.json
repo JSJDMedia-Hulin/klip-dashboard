@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 115550,
+  "GAUGE_VALUE": 121050,
   "COLLECTED": 188839,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,10 @@
     [
       "Blake Ladd",
       15000
+    ],
+    [
+      "Stacey Anderson",
+      5500
     ],
     [
       "Alex Wing",
@@ -26,16 +30,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 40950,
+  "DAILY_TOTAL": 46450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 211810,
+      "value": 217310,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 193310,
+      "value": 198810,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Stacey Anderson",
+      2750
+    ],
     [
       "William Zalstein",
       5000
@@ -60,18 +68,14 @@
     [
       "Blake Ladd",
       15000
-    ],
-    [
-      "Robbie Carter",
-      2500
     ]
   ],
   "OPPS": [
+    "Chad Richart",
     "Michelle Brady",
     "Seth Dyson",
     "Kathy Dowdy",
-    "Scott Hulin",
-    "Juan Pena"
+    "Scott Hulin"
   ],
   "TOP": [
     [
@@ -97,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1284450,
-    "value": 165550,
+    "toGo": 1278950,
+    "value": 171050,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
