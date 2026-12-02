@@ -14,6 +14,10 @@
       11950
     ],
     [
+      "Alex Wing",
+      3500
+    ],
+    [
       "Lilly Wang",
       3000
     ],
@@ -22,7 +26,7 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 32450,
+  "DAILY_TOTAL": 35950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -31,7 +35,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 184810,
+      "value": 188310,
       "accent": "#a77bff"
     },
     {
@@ -41,6 +45,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      3500
+    ],
     [
       "William Zalstein",
       11950
@@ -59,11 +67,11 @@
     ]
   ],
   "OPPS": [
+    "Juan Pena",
     "Dustin Stenta",
     "Juan Pena",
     "Scott Busenbark",
-    "Jeremy Reynolds",
-    "Alex Wing"
+    "Jeremy Reynolds"
   ],
   "TOP": [
     [
@@ -89,8 +97,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1292950,
-    "value": 157050,
+    "toGo": 1289450,
+    "value": 160550,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
