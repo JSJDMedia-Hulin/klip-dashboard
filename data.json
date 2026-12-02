@@ -67,7 +67,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 219185,
+      "value": 231185,
       "accent": "#a77bff"
     },
     {
@@ -99,11 +99,11 @@
     ]
   ],
   "OPPS": [
+    "Mark Hammonds",
     "Maria Hamidi",
     "Lilly Wang",
     "Michelle Brady",
-    "Robbie Carter",
-    "Geoffrey Forneret"
+    "Robbie Carter"
   ],
   "TOP": [
     [
@@ -129,8 +129,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1238575,
-    "value": 211425,
+    "toGo": 1226575,
+    "value": 223425,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
