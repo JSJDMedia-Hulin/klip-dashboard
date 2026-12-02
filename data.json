@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 95100,
-  "COLLECTED": 115601,
+  "GAUGE_VALUE": 110550,
+  "COLLECTED": 188839,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Blake Ladd",
       15000
+    ],
+    [
+      "William Zalstein",
+      11950
     ],
     [
       "Lilly Wang",
@@ -18,16 +22,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 20500,
+  "DAILY_TOTAL": 32450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 191360,
+      "value": 206810,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 172860,
+      "value": 184810,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "William Zalstein",
+      11950
+    ],
     [
       "Blake Ladd",
       15000
@@ -51,6 +59,8 @@
     ]
   ],
   "OPPS": [
+    "Dustin Stenta",
+    "Juan Pena",
     "Scott Busenbark",
     "Jeremy Reynolds",
     "Alex Wing"
@@ -79,8 +89,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1304900,
-    "value": 145100,
+    "toGo": 1292950,
+    "value": 157050,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
