@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 141050,
+  "GAUGE_VALUE": 143500,
   "COLLECTED": 188839,
   "GOAL": 1400000,
   "DAILY": [
@@ -46,7 +46,7 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 237310,
+      "value": 239760,
       "accent": "#38e1ff"
     },
     {
@@ -107,8 +107,8 @@
       19800
     ],
     [
-      "Alan Zickefoose",
-      17000
+      "Troy LoCoco",
+      18650
     ]
   ],
   "BANNER": {
