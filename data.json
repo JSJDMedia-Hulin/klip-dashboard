@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 173425,
+  "GAUGE_VALUE": 175425,
   "COLLECTED": 208264,
   "GOAL": 1400000,
   "DAILY": [
@@ -66,12 +66,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 269685,
+      "value": 271685,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 231185,
+      "value": 233185,
       "accent": "#a77bff"
     },
     {
@@ -81,6 +81,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Michelle Brady",
+      2000
+    ],
     [
       "Sara Williams",
       12000
@@ -96,10 +100,6 @@
     [
       "David Lusby",
       4800
-    ],
-    [
-      "Troy LoCoco",
-      2450
     ]
   ],
   "OPPS": [
@@ -133,8 +133,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1226575,
-    "value": 223425,
+    "toGo": 1224575,
+    "value": 225425,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
