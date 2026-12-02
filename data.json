@@ -40,9 +40,13 @@
     [
       "Robbie Carter",
       2500
+    ],
+    [
+      "Troy LoCoco",
+      2450
     ]
   ],
-  "DAILY_TOTAL": 66450,
+  "DAILY_TOTAL": 68900,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -51,7 +55,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 198810,
+      "value": 201260,
       "accent": "#a77bff"
     },
     {
@@ -61,6 +65,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Troy LoCoco",
+      2450
+    ],
     [
       "Aaron Allen",
       10000
@@ -76,18 +84,14 @@
     [
       "Alex Wing",
       3500
-    ],
-    [
-      "William Zalstein",
-      11950
     ]
   ],
   "OPPS": [
+    "Juan Pena",
     "Michelle Brady",
     "Scott Busenbark",
     "Troy LoCoco",
-    "Liam Bayly",
-    "Derek Rosenberg"
+    "Liam Bayly"
   ],
   "TOP": [
     [
@@ -113,8 +117,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1258950,
-    "value": 191050,
+    "toGo": 1256500,
+    "value": 193500,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
