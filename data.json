@@ -4,53 +4,8 @@
   "GAUGE_VALUE": 74600,
   "COLLECTED": 115601,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Kathy Dowdy",
-      19500
-    ],
-    [
-      "Alan Zickefoose",
-      17000
-    ],
-    [
-      "Seth Dyson",
-      7000
-    ],
-    [
-      "Aaron Allen",
-      6000
-    ],
-    [
-      "Coleman Perret",
-      6000
-    ],
-    [
-      "Mark Hammonds",
-      5500
-    ],
-    [
-      "Jeff Kitchen",
-      3500
-    ],
-    [
-      "Dustin Stenta",
-      3250
-    ],
-    [
-      "William Zalstein",
-      2850
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ],
-    [
-      "Brendan Welsh",
-      1500
-    ]
-  ],
-  "DAILY_TOTAL": 74600,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -68,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Kathy Dowdy",
-      19500
-    ],
-    [
-      "Dustin Stenta",
-      3250
-    ],
-    [
-      "Aaron Allen",
-      6000
-    ],
-    [
-      "Seth Dyson",
-      3500
-    ],
-    [
-      "Brendan Welsh",
-      1500
-    ]
-  ],
-  "OPPS": [
-    "Geoffrey Forneret",
-    "Geoffrey Forneret",
-    "Sara Williams",
-    "Troy LoCoco",
-    "Liam Bayly"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Kathy Dowdy",
