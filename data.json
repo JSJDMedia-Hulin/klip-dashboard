@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 218300,
+  "GAUGE_VALUE": 224675,
   "COLLECTED": 242426,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,10 @@
     [
       "Sara Williams",
       9875
+    ],
+    [
+      "Scott Busenbark",
+      6375
     ],
     [
       "David Lusby",
@@ -42,11 +46,11 @@
       0
     ]
   ],
-  "DAILY_TOTAL": 42875,
+  "DAILY_TOTAL": 49250,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 314560,
+      "value": 320935,
       "accent": "#38e1ff"
     },
     {
@@ -62,6 +66,10 @@
   ],
   "LAST5": [
     [
+      "Scott Busenbark",
+      6375
+    ],
+    [
       "David Lusby",
       5000
     ],
@@ -76,10 +84,6 @@
     [
       "Troy LoCoco",
       1500
-    ],
-    [
-      "Jeremy Reynolds",
-      6500
     ]
   ],
   "OPPS": [
