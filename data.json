@@ -6,20 +6,24 @@
   "GOAL": 1400000,
   "DAILY": [
     [
+      "Lilly Wang",
+      2500
+    ],
+    [
       "Mark Hammonds",
       0
     ]
   ],
-  "DAILY_TOTAL": 0,
+  "DAILY_TOTAL": 2500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 271685,
+      "value": 274185,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 233185,
+      "value": 235685,
       "accent": "#a77bff"
     },
     {
@@ -28,7 +32,12 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Lilly Wang",
+      2500
+    ]
+  ],
   "OPPS": [
     "Jeff Kitchen"
   ],
@@ -56,8 +65,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1224575,
-    "value": 225425,
+    "toGo": 1222075,
+    "value": 227925,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
