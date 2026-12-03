@@ -55,7 +55,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 276060,
+      "value": 282435,
       "accent": "#a77bff"
     },
     {
@@ -87,11 +87,11 @@
     ]
   ],
   "OPPS": [
+    "Kathy Dowdy",
     "Brice Purkeypile",
     "Lori Zapata",
     "Brittany Jackson",
-    "Lilly Wang",
-    "Seth Dyson"
+    "Lilly Wang"
   ],
   "TOP": [
     [
@@ -117,8 +117,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1181700,
-    "value": 268300,
+    "toGo": 1175325,
+    "value": 274675,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
