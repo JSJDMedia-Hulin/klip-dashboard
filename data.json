@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 201800,
+  "GAUGE_VALUE": 208300,
   "COLLECTED": 236576,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,6 +14,10 @@
       9875
     ],
     [
+      "Seth Dyson",
+      5000
+    ],
+    [
       "Lilly Wang",
       2500
     ],
@@ -22,20 +26,24 @@
       1500
     ],
     [
+      "Troy LoCoco",
+      1500
+    ],
+    [
       "Mark Hammonds",
       0
     ]
   ],
-  "DAILY_TOTAL": 26375,
+  "DAILY_TOTAL": 32875,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 298060,
+      "value": 304560,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 261060,
+      "value": 266060,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +53,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Seth Dyson",
+      5000
+    ],
+    [
+      "Troy LoCoco",
+      1500
+    ],
     [
       "Jeremy Reynolds",
       6500
@@ -56,14 +72,6 @@
     [
       "Michelle Brady",
       1500
-    ],
-    [
-      "Sara Williams",
-      6375
-    ],
-    [
-      "Sara Williams",
-      3500
     ]
   ],
   "OPPS": [
@@ -83,22 +91,22 @@
       22550
     ],
     [
+      "Seth Dyson",
+      22000
+    ],
+    [
       "Dustin Stenta",
       21950
     ],
     [
       "Sara Williams",
       21875
-    ],
-    [
-      "Alex Wing",
-      20885
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1196700,
-    "value": 253300,
+    "toGo": 1191700,
+    "value": 258300,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
