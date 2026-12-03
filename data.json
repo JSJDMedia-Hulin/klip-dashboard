@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 208300,
+  "GAUGE_VALUE": 213300,
   "COLLECTED": 236576,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,10 @@
     [
       "Sara Williams",
       9875
+    ],
+    [
+      "Lori Zapata",
+      5000
     ],
     [
       "Seth Dyson",
@@ -34,16 +38,16 @@
       0
     ]
   ],
-  "DAILY_TOTAL": 32875,
+  "DAILY_TOTAL": 37875,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 304560,
+      "value": 309560,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 266060,
+      "value": 271060,
       "accent": "#a77bff"
     },
     {
@@ -53,6 +57,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lori Zapata",
+      5000
+    ],
     [
       "Seth Dyson",
       5000
@@ -68,10 +76,6 @@
     [
       "Jeremy Reynolds",
       6000
-    ],
-    [
-      "Michelle Brady",
-      1500
     ]
   ],
   "OPPS": [
@@ -105,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1191700,
-    "value": 258300,
+    "toGo": 1186700,
+    "value": 263300,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
