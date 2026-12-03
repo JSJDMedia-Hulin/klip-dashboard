@@ -4,65 +4,8 @@
   "GAUGE_VALUE": 175425,
   "COLLECTED": 208264,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "William Zalstein",
-      16950
-    ],
-    [
-      "Blake Ladd",
-      15000
-    ],
-    [
-      "Alex Wing",
-      14125
-    ],
-    [
-      "Sara Williams",
-      12000
-    ],
-    [
-      "Aaron Allen",
-      10000
-    ],
-    [
-      "Seth Dyson",
-      10000
-    ],
-    [
-      "David Lusby",
-      4800
-    ],
-    [
-      "Lilly Wang",
-      3000
-    ],
-    [
-      "Kathy Dowdy",
-      2750
-    ],
-    [
-      "Stacey Anderson",
-      2750
-    ],
-    [
-      "Lori Zapata",
-      2500
-    ],
-    [
-      "Robbie Carter",
-      2500
-    ],
-    [
-      "Troy LoCoco",
-      2450
-    ],
-    [
-      "Michelle Brady",
-      2000
-    ]
-  ],
-  "DAILY_TOTAL": 100825,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -80,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Michelle Brady",
-      2000
-    ],
-    [
-      "Sara Williams",
-      12000
-    ],
-    [
-      "Alex Wing",
-      10625
-    ],
-    [
-      "Lori Zapata",
-      2500
-    ],
-    [
-      "David Lusby",
-      4800
-    ]
-  ],
-  "OPPS": [
-    "Troy LoCoco",
-    "Justin Vucina",
-    "Mark Hammonds",
-    "Maria Hamidi",
-    "Lilly Wang"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Kathy Dowdy",
