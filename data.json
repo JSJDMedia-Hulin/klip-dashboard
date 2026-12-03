@@ -47,7 +47,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 271060,
+      "value": 276060,
       "accent": "#a77bff"
     },
     {
@@ -109,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1186700,
-    "value": 263300,
+    "toGo": 1181700,
+    "value": 268300,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
