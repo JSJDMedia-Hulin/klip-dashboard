@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 187800,
+  "GAUGE_VALUE": 189300,
   "COLLECTED": 227076,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Sara Williams",
       9875
+    ],
+    [
+      "Jeremy Reynolds",
+      6000
     ],
     [
       "Lilly Wang",
@@ -22,11 +26,11 @@
       0
     ]
   ],
-  "DAILY_TOTAL": 13875,
+  "DAILY_TOTAL": 19875,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 285560,
+      "value": 291560,
       "accent": "#38e1ff"
     },
     {
@@ -41,6 +45,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Jeremy Reynolds",
+      6000
+    ],
     [
       "Michelle Brady",
       1500
