@@ -1,10 +1,15 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 175425,
+  "GAUGE_VALUE": 177925,
   "COLLECTED": 208264,
   "GOAL": 1400000,
-  "DAILY": [],
+  "DAILY": [
+    [
+      "Mark Hammonds",
+      0
+    ]
+  ],
   "DAILY_TOTAL": 0,
   "KPIS": [
     {
