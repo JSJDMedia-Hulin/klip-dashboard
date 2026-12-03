@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 177925,
+  "GAUGE_VALUE": 187800,
   "COLLECTED": 208264,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Sara Williams",
+      9875
+    ],
     [
       "Lilly Wang",
       2500
@@ -14,16 +18,16 @@
       0
     ]
   ],
-  "DAILY_TOTAL": 2500,
+  "DAILY_TOTAL": 12375,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 274185,
+      "value": 284060,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 235685,
+      "value": 245560,
       "accent": "#a77bff"
     },
     {
@@ -34,11 +38,20 @@
   ],
   "LAST5": [
     [
+      "Sara Williams",
+      6375
+    ],
+    [
+      "Sara Williams",
+      3500
+    ],
+    [
       "Lilly Wang",
       2500
     ]
   ],
   "OPPS": [
+    "Seth Dyson",
     "Maddie Rife",
     "Armand Le Roux",
     "Jeff Kitchen"
@@ -57,18 +70,18 @@
       21950
     ],
     [
-      "Alex Wing",
-      20885
+      "Sara Williams",
+      21875
     ],
     [
-      "David Lusby",
-      20100
+      "Alex Wing",
+      20885
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1222075,
-    "value": 227925,
+    "toGo": 1212200,
+    "value": 237800,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
