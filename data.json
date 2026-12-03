@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 213300,
+  "GAUGE_VALUE": 218300,
   "COLLECTED": 242426,
   "GOAL": 1400000,
   "DAILY": [
@@ -12,6 +12,10 @@
     [
       "Sara Williams",
       9875
+    ],
+    [
+      "David Lusby",
+      5000
     ],
     [
       "Lori Zapata",
@@ -38,11 +42,11 @@
       0
     ]
   ],
-  "DAILY_TOTAL": 37875,
+  "DAILY_TOTAL": 42875,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 309560,
+      "value": 314560,
       "accent": "#38e1ff"
     },
     {
@@ -58,6 +62,10 @@
   ],
   "LAST5": [
     [
+      "David Lusby",
+      5000
+    ],
+    [
       "Lori Zapata",
       5000
     ],
@@ -72,10 +80,6 @@
     [
       "Jeremy Reynolds",
       6500
-    ],
-    [
-      "Jeremy Reynolds",
-      6000
     ]
   ],
   "OPPS": [
@@ -91,6 +95,10 @@
       32250
     ],
     [
+      "David Lusby",
+      25100
+    ],
+    [
       "Blake Ladd",
       22550
     ],
@@ -101,10 +109,6 @@
     [
       "Dustin Stenta",
       21950
-    ],
-    [
-      "Sara Williams",
-      21875
     ]
   ],
   "BANNER": {
