@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 246475,
+  "GAUGE_VALUE": 258275,
   "COLLECTED": 320076,
   "GOAL": 1400000,
   "DAILY": [
@@ -35,7 +35,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 304235,
+      "value": 316035,
       "accent": "#a77bff"
     },
     {
@@ -97,8 +97,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1153525,
-    "value": 296475,
+    "toGo": 1141725,
+    "value": 308275,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
