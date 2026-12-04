@@ -6,6 +6,10 @@
   "GOAL": 1400000,
   "DAILY": [
     [
+      "Scott Busenbark",
+      7500
+    ],
+    [
       "Mark Hammonds",
       3500
     ],
@@ -14,11 +18,11 @@
       3300
     ]
   ],
-  "DAILY_TOTAL": 6800,
+  "DAILY_TOTAL": 14300,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 327735,
+      "value": 335235,
       "accent": "#38e1ff"
     },
     {
@@ -47,11 +51,11 @@
     ]
   ],
   "OPPS": [
+    "Aaron Moreland",
     "Maria Hamidi",
     "Scott Busenbark",
     "William Zalstein",
-    "Mandy Corriea",
-    "Kathy Dowdy"
+    "Mandy Corriea"
   ],
   "TOP": [
     [
