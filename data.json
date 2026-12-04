@@ -1,11 +1,16 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 224675,
+  "GAUGE_VALUE": 228175,
   "COLLECTED": 265926,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Mark Hammonds",
+      3500
+    ]
+  ],
+  "DAILY_TOTAL": 3500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -14,7 +19,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 282435,
+      "value": 285935,
       "accent": "#a77bff"
     },
     {
@@ -23,13 +28,18 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Mark Hammonds",
+      3500
+    ]
+  ],
   "OPPS": [
+    "Scott Busenbark",
+    "William Zalstein",
     "Mandy Corriea",
-    "Michelle Troupe",
-    "Stacey Anderson",
-    "Juan Pena",
-    "Juan Pena"
+    "Kathy Dowdy",
+    "Mandy Corriea"
   ],
   "TOP": [
     [
@@ -55,8 +65,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1175325,
-    "value": 274675,
+    "toGo": 1171825,
+    "value": 278175,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
