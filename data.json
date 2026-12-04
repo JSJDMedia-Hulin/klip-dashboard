@@ -10,23 +10,23 @@
       7500
     ],
     [
-      "Kathy Dowdy",
-      5000
+      "Mark Hammonds",
+      6000
     ],
     [
-      "Mark Hammonds",
-      3500
+      "Kathy Dowdy",
+      5000
     ],
     [
       "Troy LoCoco",
       3300
     ]
   ],
-  "DAILY_TOTAL": 19300,
+  "DAILY_TOTAL": 21800,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 340235,
+      "value": 342735,
       "accent": "#38e1ff"
     },
     {
@@ -41,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Mark Hammonds",
+      2500
+    ],
     [
       "Kathy Dowdy",
       5000
