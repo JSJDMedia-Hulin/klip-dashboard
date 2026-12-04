@@ -2,51 +2,10 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 224675,
-  "COLLECTED": 250426,
+  "COLLECTED": 265926,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Jeremy Reynolds",
-      12500
-    ],
-    [
-      "Sara Williams",
-      9875
-    ],
-    [
-      "Scott Busenbark",
-      6375
-    ],
-    [
-      "David Lusby",
-      5000
-    ],
-    [
-      "Lori Zapata",
-      5000
-    ],
-    [
-      "Seth Dyson",
-      5000
-    ],
-    [
-      "Lilly Wang",
-      2500
-    ],
-    [
-      "Michelle Brady",
-      1500
-    ],
-    [
-      "Troy LoCoco",
-      1500
-    ],
-    [
-      "Mark Hammonds",
-      0
-    ]
-  ],
-  "DAILY_TOTAL": 49250,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -64,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Scott Busenbark",
-      6375
-    ],
-    [
-      "David Lusby",
-      5000
-    ],
-    [
-      "Lori Zapata",
-      5000
-    ],
-    [
-      "Seth Dyson",
-      5000
-    ],
-    [
-      "Troy LoCoco",
-      1500
-    ]
-  ],
-  "OPPS": [
-    "William Zalstein",
-    "Tan Gangani",
-    "Aaron Moreland",
-    "Hart Probst",
-    "Scott Busenbark"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Kathy Dowdy",
