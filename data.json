@@ -6,6 +6,10 @@
   "GOAL": 1400000,
   "DAILY": [
     [
+      "Stacey Anderson",
+      11800
+    ],
+    [
       "Scott Busenbark",
       7500
     ],
@@ -22,11 +26,11 @@
       3300
     ]
   ],
-  "DAILY_TOTAL": 21800,
+  "DAILY_TOTAL": 33600,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 342735,
+      "value": 354535,
       "accent": "#38e1ff"
     },
     {
@@ -42,6 +46,10 @@
   ],
   "LAST5": [
     [
+      "Stacey Anderson",
+      11800
+    ],
+    [
       "Mark Hammonds",
       2500
     ],
@@ -56,10 +64,6 @@
     [
       "Troy LoCoco",
       3300
-    ],
-    [
-      "Mark Hammonds",
-      3500
     ]
   ],
   "OPPS": [
