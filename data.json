@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 290925,
-  "COLLECTED": 384220,
+  "GAUGE_VALUE": 296025,
+  "COLLECTED": 396020,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -12,6 +12,10 @@
     [
       "Stacey Anderson",
       5500
+    ],
+    [
+      "Hart Probst",
+      5100
     ],
     [
       "Brittany Jackson",
@@ -34,11 +38,11 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 29150,
+  "DAILY_TOTAL": 34250,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 30650,
+      "value": 35750,
       "accent": "#38e1ff"
     },
     {
@@ -54,6 +58,10 @@
   ],
   "LAST5": [
     [
+      "Hart Probst",
+      5100
+    ],
+    [
       "Michelle Troupe",
       2500
     ],
@@ -68,10 +76,6 @@
     [
       "Kathy Dowdy",
       7650
-    ],
-    [
-      "William Zalstein",
-      4500
     ]
   ],
   "OPPS": [
@@ -91,22 +95,22 @@
       5500
     ],
     [
+      "Hart Probst",
+      5100
+    ],
+    [
       "Brittany Jackson",
       5000
     ],
     [
       "William Zalstein",
       4500
-    ],
-    [
-      "Oscar Tavares",
-      2500
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1109075,
-    "value": 290925,
+    "toGo": 1103975,
+    "value": 296025,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
