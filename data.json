@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 272775,
-  "COLLECTED": 350991,
+  "GAUGE_VALUE": 280425,
+  "COLLECTED": 351241,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Kathy Dowdy",
+      7650
+    ],
     [
       "Brittany Jackson",
       5000
@@ -18,16 +22,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 11000,
+  "DAILY_TOTAL": 18650,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 12500,
+      "value": 20150,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 12500,
+      "value": 20150,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Kathy Dowdy",
+      7650
+    ],
     [
       "William Zalstein",
       4500
@@ -59,6 +67,10 @@
   ],
   "TOP": [
     [
+      "Kathy Dowdy",
+      7650
+    ],
+    [
       "Brittany Jackson",
       5000
     ],
@@ -77,8 +89,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1127225,
-    "value": 272775,
+    "toGo": 1119575,
+    "value": 280425,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
