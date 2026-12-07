@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 261775,
+  "GAUGE_VALUE": 263275,
   "COLLECTED": 333491,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Aaron Moreland",
+      1500
+    ]
+  ],
+  "DAILY_TOTAL": 1500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 1500,
+      "value": 3000,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 1500,
+      "value": 3000,
       "accent": "#a77bff"
     },
     {
@@ -23,11 +28,22 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Aaron Moreland",
+      1500
+    ]
+  ],
   "OPPS": [
+    "Maria Hamidi",
+    "Maddie Rife",
     "Juan Pena"
   ],
   "TOP": [
+    [
+      "Aaron Moreland",
+      1500
+    ],
     [
       "Lilly Wang",
       1500
@@ -35,8 +51,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1138225,
-    "value": 311775,
+    "toGo": 1136725,
+    "value": 313275,
     "goal": 1450000,
     "yellow": 1200000,
     "max": 1800000
