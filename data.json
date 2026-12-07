@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 285925,
+  "GAUGE_VALUE": 288425,
   "COLLECTED": 356341,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,20 +22,24 @@
       4500
     ],
     [
+      "Oscar Tavares",
+      2500
+    ],
+    [
       "Aaron Moreland",
       1500
     ]
   ],
-  "DAILY_TOTAL": 24150,
+  "DAILY_TOTAL": 26650,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 25650,
+      "value": 28150,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 25650,
+      "value": 28150,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Oscar Tavares",
+      2500
+    ],
     [
       "Stacey Anderson",
       5500
@@ -60,18 +68,14 @@
     [
       "Brittany Jackson",
       5000
-    ],
-    [
-      "Aaron Moreland",
-      1500
     ]
   ],
   "OPPS": [
+    "Tan Gangani",
+    "Stacey Anderson",
+    "Seth Dyson",
     "Oscar Tavares",
-    "Michelle Troupe",
-    "Geoffrey Forneret",
-    "Sara Williams",
-    "Robbie Carter"
+    "Michelle Troupe"
   ],
   "TOP": [
     [
@@ -91,14 +95,14 @@
       4500
     ],
     [
-      "Aaron Moreland",
-      1500
+      "Oscar Tavares",
+      2500
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1114075,
-    "value": 285925,
+    "toGo": 1111575,
+    "value": 288425,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
