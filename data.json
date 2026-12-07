@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 268275,
+  "GAUGE_VALUE": 272775,
   "COLLECTED": 350991,
   "GOAL": 1400000,
   "DAILY": [
@@ -10,15 +10,19 @@
       5000
     ],
     [
+      "William Zalstein",
+      4500
+    ],
+    [
       "Aaron Moreland",
       1500
     ]
   ],
-  "DAILY_TOTAL": 6500,
+  "DAILY_TOTAL": 11000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 8000,
+      "value": 12500,
       "accent": "#38e1ff"
     },
     {
@@ -34,6 +38,10 @@
   ],
   "LAST5": [
     [
+      "William Zalstein",
+      4500
+    ],
+    [
       "Brittany Jackson",
       5000
     ],
@@ -43,16 +51,20 @@
     ]
   ],
   "OPPS": [
+    "Sara Williams",
+    "Robbie Carter",
     "Michelle Brady",
     "Brittany Jackson",
-    "Maria Hamidi",
-    "Maddie Rife",
-    "Juan Pena"
+    "Maria Hamidi"
   ],
   "TOP": [
     [
       "Brittany Jackson",
       5000
+    ],
+    [
+      "William Zalstein",
+      4500
     ],
     [
       "Aaron Moreland",
@@ -65,8 +77,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1131725,
-    "value": 268275,
+    "toGo": 1127225,
+    "value": 272775,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
