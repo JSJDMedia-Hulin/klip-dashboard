@@ -2,12 +2,16 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 280425,
-  "COLLECTED": 351241,
+  "COLLECTED": 356341,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Kathy Dowdy",
       7650
+    ],
+    [
+      "Stacey Anderson",
+      5500
     ],
     [
       "Brittany Jackson",
@@ -22,16 +26,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 18650,
+  "DAILY_TOTAL": 24150,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 20150,
+      "value": 25650,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 20150,
+      "value": 25650,
       "accent": "#a77bff"
     },
     {
@@ -71,6 +75,10 @@
       7650
     ],
     [
+      "Stacey Anderson",
+      5500
+    ],
+    [
       "Brittany Jackson",
       5000
     ],
@@ -80,10 +88,6 @@
     ],
     [
       "Aaron Moreland",
-      1500
-    ],
-    [
-      "Lilly Wang",
       1500
     ]
   ],
