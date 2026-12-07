@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 288425,
-  "COLLECTED": 360341,
+  "GAUGE_VALUE": 290925,
+  "COLLECTED": 384220,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -22,6 +22,10 @@
       4500
     ],
     [
+      "Michelle Troupe",
+      2500
+    ],
+    [
       "Oscar Tavares",
       2500
     ],
@@ -30,16 +34,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 26650,
+  "DAILY_TOTAL": 29150,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 28150,
+      "value": 30650,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 28150,
+      "value": 30650,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Michelle Troupe",
+      2500
+    ],
     [
       "Oscar Tavares",
       2500
@@ -64,10 +72,6 @@
     [
       "William Zalstein",
       4500
-    ],
-    [
-      "Brittany Jackson",
-      5000
     ]
   ],
   "OPPS": [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1111575,
-    "value": 288425,
+    "toGo": 1109075,
+    "value": 290925,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
