@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 280425,
+  "GAUGE_VALUE": 285925,
   "COLLECTED": 356341,
   "GOAL": 1400000,
   "DAILY": [
@@ -45,6 +45,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Stacey Anderson",
+      5500
+    ],
     [
       "Kathy Dowdy",
       7650
@@ -93,8 +97,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1119575,
-    "value": 280425,
+    "toGo": 1114075,
+    "value": 285925,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
