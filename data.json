@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 348475,
+  "GAUGE_VALUE": 373325,
   "COLLECTED": 475822,
   "GOAL": 1400000,
   "DAILY": [
@@ -10,8 +10,20 @@
       33150
     ],
     [
+      "Aaron Allen",
+      10000
+    ],
+    [
       "Derek Rosenberg",
       8000
+    ],
+    [
+      "Dustin Stenta",
+      7000
+    ],
+    [
+      "Troy LoCoco",
+      6350
     ],
     [
       "Michelle Troupe",
@@ -30,56 +42,60 @@
       2500
     ],
     [
+      "Brendan Welsh",
+      1500
+    ],
+    [
       "William Zalstein",
       800
     ]
   ],
-  "DAILY_TOTAL": 52450,
+  "DAILY_TOTAL": 77300,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 88200,
+      "value": 113050,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 87400,
+      "value": 102250,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 800,
+      "value": 10800,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
     [
+      "Brendan Welsh",
+      1500
+    ],
+    [
+      "Aaron Allen",
+      10000
+    ],
+    [
+      "Troy LoCoco",
+      6350
+    ],
+    [
+      "Dustin Stenta",
+      7000
+    ],
+    [
       "Lilly Wang",
-      2500
-    ],
-    [
-      "Derek Rosenberg",
-      5000
-    ],
-    [
-      "Derek Rosenberg",
-      3000
-    ],
-    [
-      "Justin Vucina",
-      33150
-    ],
-    [
-      "Robbie Carter",
       2500
     ]
   ],
   "OPPS": [
+    "Justin Vucina",
     "Sara Williams",
     "Justin Vucina",
     "Michelle Troupe",
-    "Jeff Kitchen",
-    "Maria Hamidi"
+    "Jeff Kitchen"
   ],
   "TOP": [
     [
@@ -91,22 +107,22 @@
       10200
     ],
     [
+      "Aaron Allen",
+      10000
+    ],
+    [
       "Derek Rosenberg",
       8000
     ],
     [
-      "Stacey Anderson",
-      5500
-    ],
-    [
-      "Michelle Troupe",
-      5450
+      "Dustin Stenta",
+      7000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1051525,
-    "value": 348475,
+    "toGo": 1026675,
+    "value": 373325,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
