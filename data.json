@@ -2,7 +2,7 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 348475,
-  "COLLECTED": 468820,
+  "COLLECTED": 475822,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -75,11 +75,11 @@
     ]
   ],
   "OPPS": [
+    "Sara Williams",
     "Justin Vucina",
     "Michelle Troupe",
     "Jeff Kitchen",
-    "Maria Hamidi",
-    "Coleman Perret"
+    "Maria Hamidi"
   ],
   "TOP": [
     [
