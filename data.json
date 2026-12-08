@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 296025,
-  "COLLECTED": 425020,
+  "GAUGE_VALUE": 298575,
+  "COLLECTED": 432150,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -14,12 +14,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 35750,
+      "value": 38300,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 35750,
+      "value": 38300,
       "accent": "#a77bff"
     },
     {
@@ -28,18 +28,23 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Kathy Dowdy",
+      2550
+    ]
+  ],
   "OPPS": [
+    "Seth Dyson",
     "Michelle Brady",
     "Lori Zapata",
     "Oscar Tavares",
-    "Derek Rosenberg",
-    "Justin Vucina"
+    "Derek Rosenberg"
   ],
   "TOP": [
     [
       "Kathy Dowdy",
-      7650
+      10200
     ],
     [
       "Stacey Anderson",
@@ -60,8 +65,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1103975,
-    "value": 296025,
+    "toGo": 1101425,
+    "value": 298575,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
