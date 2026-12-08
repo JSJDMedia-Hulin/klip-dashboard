@@ -4,8 +4,13 @@
   "GAUGE_VALUE": 296025,
   "COLLECTED": 425020,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Kathy Dowdy",
+      2550
+    ]
+  ],
+  "DAILY_TOTAL": 2550,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -25,11 +30,11 @@
   ],
   "LAST5": [],
   "OPPS": [
-    "Seth Dyson",
+    "Michelle Brady",
+    "Lori Zapata",
     "Oscar Tavares",
-    "Michelle Troupe",
-    "Maddie Rife",
-    "Kathy Dowdy"
+    "Derek Rosenberg",
+    "Justin Vucina"
   ],
   "TOP": [
     [
