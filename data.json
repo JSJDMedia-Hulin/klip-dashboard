@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 337975,
+  "GAUGE_VALUE": 340975,
   "COLLECTED": 458070,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Justin Vucina",
       33150
+    ],
+    [
+      "Derek Rosenberg",
+      3000
     ],
     [
       "Michelle Troupe",
@@ -26,16 +30,16 @@
       800
     ]
   ],
-  "DAILY_TOTAL": 41950,
+  "DAILY_TOTAL": 44950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 77700,
+      "value": 80700,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 76900,
+      "value": 79900,
       "accent": "#a77bff"
     },
     {
@@ -46,6 +50,10 @@
   ],
   "LAST5": [
     [
+      "Derek Rosenberg",
+      3000
+    ],
+    [
       "Justin Vucina",
       33150
     ],
@@ -60,18 +68,14 @@
     [
       "Michelle Troupe",
       2950
-    ],
-    [
-      "Kathy Dowdy",
-      2550
     ]
   ],
   "OPPS": [
+    "Brendan Welsh",
+    "Coleman Perret",
     "Michelle Troupe",
     "Troy LoCoco",
-    "Brice Purkeypile",
-    "Orlando Apodaca",
-    "Seth Dyson"
+    "Brice Purkeypile"
   ],
   "TOP": [
     [
@@ -97,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1062025,
-    "value": 337975,
+    "toGo": 1059025,
+    "value": 340975,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
