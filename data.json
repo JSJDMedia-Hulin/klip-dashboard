@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 298575,
+  "GAUGE_VALUE": 301525,
   "COLLECTED": 432150,
   "GOAL": 1400000,
   "DAILY": [
@@ -19,7 +19,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 38300,
+      "value": 41250,
       "accent": "#a77bff"
     },
     {
@@ -30,16 +30,20 @@
   ],
   "LAST5": [
     [
+      "Michelle Troupe",
+      2950
+    ],
+    [
       "Kathy Dowdy",
       2550
     ]
   ],
   "OPPS": [
+    "Sara Williams",
+    "Orlando Apodaca",
     "Seth Dyson",
     "Michelle Brady",
-    "Lori Zapata",
-    "Oscar Tavares",
-    "Derek Rosenberg"
+    "Lori Zapata"
   ],
   "TOP": [
     [
@@ -65,8 +69,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1101425,
-    "value": 298575,
+    "toGo": 1098475,
+    "value": 301525,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
