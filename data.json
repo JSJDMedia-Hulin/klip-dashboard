@@ -1,20 +1,28 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 301525,
+  "GAUGE_VALUE": 302325,
   "COLLECTED": 432150,
   "GOAL": 1400000,
   "DAILY": [
     [
+      "Michelle Troupe",
+      2950
+    ],
+    [
       "Kathy Dowdy",
       2550
+    ],
+    [
+      "William Zalstein",
+      800
     ]
   ],
-  "DAILY_TOTAL": 2550,
+  "DAILY_TOTAL": 6300,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 38300,
+      "value": 42050,
       "accent": "#38e1ff"
     },
     {
@@ -24,11 +32,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 0,
+      "value": 800,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "William Zalstein",
+      800
+    ],
     [
       "Michelle Troupe",
       2950
@@ -55,22 +67,22 @@
       5500
     ],
     [
-      "Hart Probst",
-      5100
-    ],
-    [
-      "Brittany Jackson",
-      5000
+      "Michelle Troupe",
+      5450
     ],
     [
       "William Zalstein",
-      4500
+      5300
+    ],
+    [
+      "Hart Probst",
+      5100
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1098475,
-    "value": 301525,
+    "toGo": 1097675,
+    "value": 302325,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
