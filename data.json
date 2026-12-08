@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 373325,
+  "GAUGE_VALUE": 375825,
   "COLLECTED": 475822,
   "GOAL": 1400000,
   "DAILY": [
@@ -70,6 +70,10 @@
   ],
   "LAST5": [
     [
+      "Lilly Wang",
+      2500
+    ],
+    [
       "Brendan Welsh",
       1500
     ],
@@ -84,18 +88,14 @@
     [
       "Dustin Stenta",
       7000
-    ],
-    [
-      "Lilly Wang",
-      2500
     ]
   ],
   "OPPS": [
+    "Liam Bayly",
     "Derek Rosenberg",
     "Justin Vucina",
     "Sara Williams",
-    "Justin Vucina",
-    "Michelle Troupe"
+    "Justin Vucina"
   ],
   "TOP": [
     [
@@ -121,8 +121,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1026675,
-    "value": 373325,
+    "toGo": 1024175,
+    "value": 375825,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
