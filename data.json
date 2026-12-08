@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 345975,
+  "GAUGE_VALUE": 348475,
   "COLLECTED": 458070,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,6 +22,10 @@
       2550
     ],
     [
+      "Lilly Wang",
+      2500
+    ],
+    [
       "Robbie Carter",
       2500
     ],
@@ -30,16 +34,16 @@
       800
     ]
   ],
-  "DAILY_TOTAL": 49950,
+  "DAILY_TOTAL": 52450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 85700,
+      "value": 88200,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 84900,
+      "value": 87400,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lilly Wang",
+      2500
+    ],
     [
       "Derek Rosenberg",
       5000
@@ -64,10 +72,6 @@
     [
       "Robbie Carter",
       2500
-    ],
-    [
-      "William Zalstein",
-      800
     ]
   ],
   "OPPS": [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1054025,
-    "value": 345975,
+    "toGo": 1051525,
+    "value": 348475,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
