@@ -4,41 +4,8 @@
   "GAUGE_VALUE": 296025,
   "COLLECTED": 396020,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Kathy Dowdy",
-      7650
-    ],
-    [
-      "Stacey Anderson",
-      5500
-    ],
-    [
-      "Hart Probst",
-      5100
-    ],
-    [
-      "Brittany Jackson",
-      5000
-    ],
-    [
-      "William Zalstein",
-      4500
-    ],
-    [
-      "Michelle Troupe",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ],
-    [
-      "Aaron Moreland",
-      1500
-    ]
-  ],
-  "DAILY_TOTAL": 34250,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -56,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Hart Probst",
-      5100
-    ],
-    [
-      "Michelle Troupe",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ],
-    [
-      "Stacey Anderson",
-      5500
-    ],
-    [
-      "Kathy Dowdy",
-      7650
-    ]
-  ],
-  "OPPS": [
-    "David Lusby",
-    "Aaron Moreland",
-    "Michelle Brady",
-    "Maria Hamidi",
-    "Oscar Tavares"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Kathy Dowdy",
