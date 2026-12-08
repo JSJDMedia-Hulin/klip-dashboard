@@ -26,16 +26,16 @@
       6350
     ],
     [
+      "Lilly Wang",
+      5000
+    ],
+    [
       "Michelle Troupe",
       2950
     ],
     [
       "Kathy Dowdy",
       2550
-    ],
-    [
-      "Lilly Wang",
-      2500
     ],
     [
       "Robbie Carter",
@@ -50,16 +50,16 @@
       800
     ]
   ],
-  "DAILY_TOTAL": 77300,
+  "DAILY_TOTAL": 79800,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 113050,
+      "value": 115550,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 102250,
+      "value": 104750,
       "accent": "#a77bff"
     },
     {
