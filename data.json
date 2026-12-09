@@ -1,25 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 394525,
+  "GAUGE_VALUE": 397025,
   "COLLECTED": 582051,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Sara Williams",
       18700
+    ],
+    [
+      "Michelle Troupe",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 18700,
+  "DAILY_TOTAL": 21200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 134250,
+      "value": 136750,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 123450,
+      "value": 125950,
       "accent": "#a77bff"
     },
     {
@@ -30,16 +34,20 @@
   ],
   "LAST5": [
     [
+      "Michelle Troupe",
+      2500
+    ],
+    [
       "Sara Williams",
       18700
     ]
   ],
   "OPPS": [
+    "Alex Wing",
     "Troy LoCoco",
     "Coleman Perret",
     "Mark Hammonds",
-    "Brittany Jackson",
-    "Blake Ladd"
+    "Brittany Jackson"
   ],
   "TOP": [
     [
@@ -65,8 +73,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1005475,
-    "value": 394525,
+    "toGo": 1002975,
+    "value": 397025,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
