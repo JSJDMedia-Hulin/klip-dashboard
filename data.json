@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 439375,
+  "GAUGE_VALUE": 441875,
   "COLLECTED": 582051,
   "GOAL": 1400000,
   "DAILY": [
@@ -50,6 +50,10 @@
   ],
   "LAST5": [
     [
+      "Mandy Corriea",
+      2500
+    ],
+    [
       "Lilly Wang",
       2350
     ],
@@ -64,18 +68,14 @@
     [
       "Michelle Troupe",
       2500
-    ],
-    [
-      "Sara Williams",
-      18700
     ]
   ],
   "OPPS": [
+    "Maria Hamidi",
     "Aaron Allen",
     "Michelle Brady",
     "Alex Wing",
-    "Troy LoCoco",
-    "Coleman Perret"
+    "Troy LoCoco"
   ],
   "TOP": [
     [
@@ -101,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 960625,
-    "value": 439375,
+    "toGo": 958125,
+    "value": 441875,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
