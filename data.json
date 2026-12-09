@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 450825,
+  "GAUGE_VALUE": 503025,
   "COLLECTED": 587051,
   "GOAL": 1400000,
   "DAILY": [
@@ -10,12 +10,28 @@
       36000
     ],
     [
+      "Aaron Allen",
+      21000
+    ],
+    [
+      "Kathy Dowdy",
+      21000
+    ],
+    [
       "Sara Williams",
       18700
     ],
     [
       "Alex Wing",
       8950
+    ],
+    [
+      "David Lusby",
+      5100
+    ],
+    [
+      "Seth Dyson",
+      5100
     ],
     [
       "Alan Zickefoose",
@@ -34,25 +50,33 @@
       2350
     ]
   ],
-  "DAILY_TOTAL": 75000,
+  "DAILY_TOTAL": 127200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 190550,
+      "value": 242750,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 143750,
+      "value": 153950,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 46800,
+      "value": 88800,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "David Lusby",
+      5100
+    ],
+    [
+      "Aaron Allen",
+      21000
+    ],
     [
       "Alex Wing",
       5950
@@ -64,22 +88,14 @@
     [
       "Mandy Corriea",
       2500
-    ],
-    [
-      "Lilly Wang",
-      2350
-    ],
-    [
-      "Alan Zickefoose",
-      4000
     ]
   ],
   "OPPS": [
+    "Juan Pena",
     "David Lusby",
     "Lilly Wang",
     "Alex Wing",
-    "Hart Probst",
-    "Coleman Perret"
+    "Hart Probst"
   ],
   "TOP": [
     [
@@ -91,22 +107,22 @@
       33150
     ],
     [
-      "Sara Williams",
-      18700
-    ],
-    [
       "Kathy Dowdy",
-      10200
+      31200
     ],
     [
       "Aaron Allen",
-      10000
+      31000
+    ],
+    [
+      "Sara Williams",
+      18700
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 949175,
-    "value": 450825,
+    "toGo": 896975,
+    "value": 503025,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
