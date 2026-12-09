@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 397025,
+  "GAUGE_VALUE": 433025,
   "COLLECTED": 582051,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Hart Probst",
+      36000
+    ],
     [
       "Sara Williams",
       18700
@@ -14,11 +18,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 21200,
+  "DAILY_TOTAL": 57200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 136750,
+      "value": 172750,
       "accent": "#38e1ff"
     },
     {
@@ -28,11 +32,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 10800,
+      "value": 46800,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Hart Probst",
+      36000
+    ],
     [
       "Michelle Troupe",
       2500
@@ -43,13 +51,17 @@
     ]
   ],
   "OPPS": [
+    "Aaron Allen",
+    "Michelle Brady",
     "Alex Wing",
     "Troy LoCoco",
-    "Coleman Perret",
-    "Mark Hammonds",
-    "Brittany Jackson"
+    "Coleman Perret"
   ],
   "TOP": [
+    [
+      "Hart Probst",
+      41100
+    ],
     [
       "Justin Vucina",
       33150
@@ -65,16 +77,12 @@
     [
       "Aaron Allen",
       10000
-    ],
-    [
-      "Derek Rosenberg",
-      8000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1002975,
-    "value": 397025,
+    "toGo": 966975,
+    "value": 433025,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
