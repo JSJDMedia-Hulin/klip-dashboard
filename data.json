@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 513025,
+  "GAUGE_VALUE": 524525,
   "COLLECTED": 591156,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,6 +22,10 @@
       18700
     ],
     [
+      "Alan Zickefoose",
+      15500
+    ],
+    [
       "Seth Dyson",
       10100
     ],
@@ -38,10 +42,6 @@
       5000
     ],
     [
-      "Alan Zickefoose",
-      4000
-    ],
-    [
       "Mandy Corriea",
       2500
     ],
@@ -54,16 +54,16 @@
       2350
     ]
   ],
-  "DAILY_TOTAL": 137200,
+  "DAILY_TOTAL": 148700,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 252750,
+      "value": 264250,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 153950,
+      "value": 165450,
       "accent": "#a77bff"
     },
     {
@@ -73,6 +73,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alan Zickefoose",
+      11500
+    ],
     [
       "Dustin Stenta",
       5000
@@ -88,18 +92,14 @@
     [
       "Alex Wing",
       5950
-    ],
-    [
-      "Alex Wing",
-      3000
     ]
   ],
   "OPPS": [
+    "Tan Gangani",
     "Michelle Troupe",
     "Dustin Stenta",
     "Oscar Tavares",
-    "Brittany Jackson",
-    "Alan Zickefoose"
+    "Brittany Jackson"
   ],
   "TOP": [
     [
@@ -125,8 +125,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 886975,
-    "value": 513025,
+    "toGo": 875475,
+    "value": 524525,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
