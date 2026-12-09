@@ -14,20 +14,28 @@
       18700
     ],
     [
+      "Alan Zickefoose",
+      4000
+    ],
+    [
       "Michelle Troupe",
       2500
+    ],
+    [
+      "Lilly Wang",
+      2350
     ]
   ],
-  "DAILY_TOTAL": 57200,
+  "DAILY_TOTAL": 63550,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 172750,
+      "value": 179100,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 125950,
+      "value": 132300,
       "accent": "#a77bff"
     },
     {
