@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 444875,
+  "GAUGE_VALUE": 450825,
   "COLLECTED": 582051,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,12 +14,12 @@
       18700
     ],
     [
-      "Alan Zickefoose",
-      4000
+      "Alex Wing",
+      8950
     ],
     [
-      "Alex Wing",
-      3000
+      "Alan Zickefoose",
+      4000
     ],
     [
       "Mandy Corriea",
@@ -34,16 +34,16 @@
       2350
     ]
   ],
-  "DAILY_TOTAL": 69050,
+  "DAILY_TOTAL": 75000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 184600,
+      "value": 190550,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 137800,
+      "value": 143750,
       "accent": "#a77bff"
     },
     {
@@ -53,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      5950
+    ],
     [
       "Alex Wing",
       3000
@@ -68,10 +72,6 @@
     [
       "Alan Zickefoose",
       4000
-    ],
-    [
-      "Hart Probst",
-      36000
     ]
   ],
   "OPPS": [
@@ -105,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 955125,
-    "value": 444875,
+    "toGo": 949175,
+    "value": 450825,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
