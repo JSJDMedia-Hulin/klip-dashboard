@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 375825,
+  "GAUGE_VALUE": 394525,
   "COLLECTED": 582051,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Sara Williams",
+      18700
+    ]
+  ],
+  "DAILY_TOTAL": 18700,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 115550,
+      "value": 134250,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 104750,
+      "value": 123450,
       "accent": "#a77bff"
     },
     {
@@ -23,18 +28,27 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Sara Williams",
+      18700
+    ]
+  ],
   "OPPS": [
+    "Coleman Perret",
+    "Mark Hammonds",
     "Brittany Jackson",
     "Blake Ladd",
-    "Michelle Troupe",
-    "Oscar Tavares",
-    "Alan Zickefoose"
+    "Michelle Troupe"
   ],
   "TOP": [
     [
       "Justin Vucina",
       33150
+    ],
+    [
+      "Sara Williams",
+      18700
     ],
     [
       "Kathy Dowdy",
@@ -47,16 +61,12 @@
     [
       "Derek Rosenberg",
       8000
-    ],
-    [
-      "Dustin Stenta",
-      7000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 1024175,
-    "value": 375825,
+    "toGo": 1005475,
+    "value": 394525,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
