@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 441875,
+  "GAUGE_VALUE": 444875,
   "COLLECTED": 582051,
   "GOAL": 1400000,
   "DAILY": [
@@ -18,6 +18,10 @@
       4000
     ],
     [
+      "Alex Wing",
+      3000
+    ],
+    [
       "Mandy Corriea",
       2500
     ],
@@ -30,16 +34,16 @@
       2350
     ]
   ],
-  "DAILY_TOTAL": 66050,
+  "DAILY_TOTAL": 69050,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 181600,
+      "value": 184600,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 134800,
+      "value": 137800,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      3000
+    ],
     [
       "Mandy Corriea",
       2500
@@ -64,18 +72,14 @@
     [
       "Hart Probst",
       36000
-    ],
-    [
-      "Michelle Troupe",
-      2500
     ]
   ],
   "OPPS": [
-    "Maria Hamidi",
-    "Aaron Allen",
-    "Michelle Brady",
-    "Alex Wing",
-    "Troy LoCoco"
+    "Juan Pena",
+    "Coleman Perret",
+    "Orlando Apodaca",
+    "Justin Vucina",
+    "Maria Hamidi"
   ],
   "TOP": [
     [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 958125,
-    "value": 441875,
+    "toGo": 955125,
+    "value": 444875,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
