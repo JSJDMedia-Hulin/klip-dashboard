@@ -4,53 +4,8 @@
   "GAUGE_VALUE": 375825,
   "COLLECTED": 475822,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Justin Vucina",
-      33150
-    ],
-    [
-      "Aaron Allen",
-      10000
-    ],
-    [
-      "Derek Rosenberg",
-      8000
-    ],
-    [
-      "Dustin Stenta",
-      7000
-    ],
-    [
-      "Troy LoCoco",
-      6350
-    ],
-    [
-      "Lilly Wang",
-      5000
-    ],
-    [
-      "Michelle Troupe",
-      2950
-    ],
-    [
-      "Kathy Dowdy",
-      2550
-    ],
-    [
-      "Robbie Carter",
-      2500
-    ],
-    [
-      "Brendan Welsh",
-      1500
-    ],
-    [
-      "William Zalstein",
-      800
-    ]
-  ],
-  "DAILY_TOTAL": 79800,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -68,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Lilly Wang",
-      2500
-    ],
-    [
-      "Brendan Welsh",
-      1500
-    ],
-    [
-      "Aaron Allen",
-      10000
-    ],
-    [
-      "Troy LoCoco",
-      6350
-    ],
-    [
-      "Dustin Stenta",
-      7000
-    ]
-  ],
-  "OPPS": [
-    "Liam Bayly",
-    "Derek Rosenberg",
-    "Justin Vucina",
-    "Sara Williams",
-    "Justin Vucina"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Justin Vucina",
