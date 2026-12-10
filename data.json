@@ -1,13 +1,13 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 535275,
-  "COLLECTED": 646523,
+  "GAUGE_VALUE": 542275,
+  "COLLECTED": 647648,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Mark Hammonds",
-      3500
+      4750
     ],
     [
       "Alan Zickefoose",
@@ -18,7 +18,7 @@
       3000
     ]
   ],
-  "DAILY_TOTAL": 9500,
+  "DAILY_TOTAL": 10750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
