@@ -1,15 +1,24 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 524525,
+  "GAUGE_VALUE": 530525,
   "COLLECTED": 612731,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Alan Zickefoose",
+      3000
+    ],
+    [
+      "Scott Busenbark",
+      3000
+    ]
+  ],
+  "DAILY_TOTAL": 6000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 264250,
+      "value": 270250,
       "accent": "#38e1ff"
     },
     {
@@ -19,12 +28,23 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 98800,
+      "value": 104800,
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
-  "OPPS": [],
+  "LAST5": [
+    [
+      "Alan Zickefoose",
+      3000
+    ],
+    [
+      "Scott Busenbark",
+      3000
+    ]
+  ],
+  "OPPS": [
+    "Alan Zickefoose"
+  ],
   "TOP": [
     [
       "Hart Probst",
@@ -49,8 +69,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 875475,
-    "value": 524525,
+    "toGo": 869475,
+    "value": 530525,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
