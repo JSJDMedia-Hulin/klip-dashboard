@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 534025,
+  "GAUGE_VALUE": 535275,
   "COLLECTED": 646523,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,12 +22,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 273750,
+      "value": 275000,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 168950,
+      "value": 170200,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +37,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Mark Hammonds",
+      1250
+    ],
     [
       "Mark Hammonds",
       3500
@@ -51,11 +55,11 @@
     ]
   ],
   "OPPS": [
+    "Mark Hammonds",
     "Dustin Stenta",
     "Michelle Brady",
     "Kathy Dowdy",
-    "Mark Hammonds",
-    "Kathy Dowdy"
+    "Mark Hammonds"
   ],
   "TOP": [
     [
@@ -81,8 +85,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 865975,
-    "value": 534025,
+    "toGo": 864725,
+    "value": 535275,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
