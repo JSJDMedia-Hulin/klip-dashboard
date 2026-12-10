@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 572950,
+  "GAUGE_VALUE": 569950,
   "COLLECTED": 653848,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,10 +22,6 @@
       3500
     ],
     [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
       "Sara Williams",
       3000
     ],
@@ -38,11 +34,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 48425,
+  "DAILY_TOTAL": 45425,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 312675,
+      "value": 309675,
       "accent": "#38e1ff"
     },
     {
@@ -58,10 +54,6 @@
   ],
   "LAST5": [
     [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
       "Sara Williams",
       3000
     ],
@@ -76,14 +68,18 @@
     [
       "Stacey Anderson",
       15925
+    ],
+    [
+      "Mark Hammonds",
+      3250
     ]
   ],
   "OPPS": [
+    "Geoffrey Forneret",
     "Jeremy Reynolds",
     "Juan Pena",
     "Michelle Troupe",
-    "Maddie Rife",
-    "Mark Hammonds"
+    "Maddie Rife"
   ],
   "TOP": [
     [
@@ -109,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 827050,
-    "value": 572950,
+    "toGo": 830050,
+    "value": 569950,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
