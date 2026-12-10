@@ -2,7 +2,7 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 534025,
-  "COLLECTED": 612731,
+  "COLLECTED": 646231,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -51,6 +51,7 @@
     ]
   ],
   "OPPS": [
+    "Robbie Carter",
     "Chad Richart",
     "Scott Busenbark",
     "Alan Zickefoose"
