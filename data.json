@@ -4,57 +4,8 @@
   "GAUGE_VALUE": 524525,
   "COLLECTED": 591156,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Hart Probst",
-      36000
-    ],
-    [
-      "Aaron Allen",
-      21000
-    ],
-    [
-      "Kathy Dowdy",
-      21000
-    ],
-    [
-      "Sara Williams",
-      18700
-    ],
-    [
-      "Alan Zickefoose",
-      15500
-    ],
-    [
-      "Seth Dyson",
-      10100
-    ],
-    [
-      "Alex Wing",
-      8950
-    ],
-    [
-      "David Lusby",
-      5100
-    ],
-    [
-      "Dustin Stenta",
-      5000
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ],
-    [
-      "Michelle Troupe",
-      2500
-    ],
-    [
-      "Lilly Wang",
-      2350
-    ]
-  ],
-  "DAILY_TOTAL": 148700,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -72,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Alan Zickefoose",
-      11500
-    ],
-    [
-      "Dustin Stenta",
-      5000
-    ],
-    [
-      "David Lusby",
-      5100
-    ],
-    [
-      "Aaron Allen",
-      21000
-    ],
-    [
-      "Alex Wing",
-      5950
-    ]
-  ],
-  "OPPS": [
-    "Michelle Brady",
-    "Tan Gangani",
-    "Michelle Troupe",
-    "Dustin Stenta",
-    "Oscar Tavares"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Hart Probst",
