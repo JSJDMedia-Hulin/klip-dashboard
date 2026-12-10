@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 572950,
+  "GAUGE_VALUE": 579200,
   "COLLECTED": 653848,
   "GOAL": 1400000,
   "DAILY": [
@@ -16,6 +16,10 @@
     [
       "Alan Zickefoose",
       6500
+    ],
+    [
+      "Justin Vucina",
+      6250
     ],
     [
       "David Lusby",
@@ -38,16 +42,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 48425,
+  "DAILY_TOTAL": 54675,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 312675,
+      "value": 318925,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 207875,
+      "value": 214125,
       "accent": "#a77bff"
     },
     {
@@ -57,6 +61,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Justin Vucina",
+      6250
+    ],
     [
       "Geoffrey Forneret",
       3000
@@ -72,18 +80,14 @@
     [
       "Mandy Corriea",
       2500
-    ],
-    [
-      "Stacey Anderson",
-      15925
     ]
   ],
   "OPPS": [
+    "Liam Bayly",
     "Blake Ladd",
     "Liam Bayly",
     "Geoffrey Forneret",
-    "Jeremy Reynolds",
-    "Juan Pena"
+    "Jeremy Reynolds"
   ],
   "TOP": [
     [
@@ -92,7 +96,7 @@
     ],
     [
       "Justin Vucina",
-      33150
+      39400
     ],
     [
       "Kathy Dowdy",
@@ -109,8 +113,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 827050,
-    "value": 572950,
+    "toGo": 820800,
+    "value": 579200,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
