@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 687150,
+  "GAUGE_VALUE": 690150,
   "COLLECTED": 698148,
   "GOAL": 1400000,
   "DAILY": [
@@ -42,6 +42,10 @@
       3500
     ],
     [
+      "Geoffrey Forneret",
+      3000
+    ],
+    [
       "Alex Wing",
       2500
     ],
@@ -50,7 +54,7 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 107950,
+  "DAILY_TOTAL": 110950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
