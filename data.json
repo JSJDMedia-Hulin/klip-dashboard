@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 610725,
+  "GAUGE_VALUE": 643325,
   "COLLECTED": 695598,
   "GOAL": 1400000,
   "DAILY": [
@@ -10,6 +10,18 @@
       23025
     ],
     [
+      "Coleman Perret",
+      14550
+    ],
+    [
+      "Dustin Stenta",
+      14550
+    ],
+    [
+      "David Lusby",
+      3500
+    ],
+    [
       "Hart Probst",
       3500
     ],
@@ -22,25 +34,33 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 31525,
+  "DAILY_TOTAL": 64125,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 350450,
+      "value": 383050,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 245650,
+      "value": 254150,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 104800,
+      "value": 128900,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "David Lusby",
+      3500
+    ],
+    [
+      "Dustin Stenta",
+      14550
+    ],
     [
       "Alex Wing",
       2500
@@ -52,18 +72,14 @@
     [
       "Mandy Corriea",
       23025
-    ],
-    [
-      "Hart Probst",
-      3500
     ]
   ],
   "OPPS": [
+    "David Lusby",
     "Brendan Welsh",
     "Michelle Troupe",
     "Lori Zapata",
-    "Michelle Troupe",
-    "Orlando Apodaca"
+    "Michelle Troupe"
   ],
   "TOP": [
     [
@@ -89,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 789275,
-    "value": 610725,
+    "toGo": 756675,
+    "value": 643325,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
