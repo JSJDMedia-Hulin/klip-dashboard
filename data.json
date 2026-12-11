@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 643325,
+  "GAUGE_VALUE": 646825,
   "COLLECTED": 695598,
   "GOAL": 1400000,
   "DAILY": [
@@ -26,6 +26,10 @@
       3500
     ],
     [
+      "Seth Dyson",
+      3500
+    ],
+    [
       "Alex Wing",
       2500
     ],
@@ -34,16 +38,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 64125,
+  "DAILY_TOTAL": 67625,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 383050,
+      "value": 386550,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 254150,
+      "value": 257650,
       "accent": "#a77bff"
     },
     {
@@ -53,6 +57,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Seth Dyson",
+      3500
+    ],
     [
       "David Lusby",
       3500
@@ -68,17 +76,13 @@
     [
       "Maddie Rife",
       2500
-    ],
-    [
-      "Mandy Corriea",
-      23025
     ]
   ],
   "OPPS": [
+    "Robbie Carter",
+    "Michelle Brady",
     "David Lusby",
     "Brendan Welsh",
-    "Michelle Troupe",
-    "Lori Zapata",
     "Michelle Troupe"
   ],
   "TOP": [
@@ -105,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 756675,
-    "value": 643325,
+    "toGo": 753175,
+    "value": 646825,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
