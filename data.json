@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 608225,
+  "GAUGE_VALUE": 610725,
   "COLLECTED": 681448,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,20 +14,24 @@
       3500
     ],
     [
+      "Alex Wing",
+      2500
+    ],
+    [
       "Maddie Rife",
       2500
     ]
   ],
-  "DAILY_TOTAL": 29025,
+  "DAILY_TOTAL": 31525,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 347950,
+      "value": 350450,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 243150,
+      "value": 245650,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      2500
+    ],
     [
       "Maddie Rife",
       2500
@@ -51,10 +59,11 @@
     ]
   ],
   "OPPS": [
+    "Lori Zapata",
+    "Michelle Troupe",
     "Orlando Apodaca",
     "Derek Rosenberg",
-    "Maddie Rife",
-    "Jeremy Reynolds"
+    "Maddie Rife"
   ],
   "TOP": [
     [
@@ -80,8 +89,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 791775,
-    "value": 608225,
+    "toGo": 789275,
+    "value": 610725,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
