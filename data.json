@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 683325,
+  "GAUGE_VALUE": 687150,
   "COLLECTED": 698148,
   "GOAL": 1400000,
   "DAILY": [
@@ -26,6 +26,10 @@
       14550
     ],
     [
+      "Sara Williams",
+      3825
+    ],
+    [
       "David Lusby",
       3500
     ],
@@ -46,11 +50,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 104125,
+  "DAILY_TOTAL": 107950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 423050,
+      "value": 426875,
       "accent": "#38e1ff"
     },
     {
@@ -66,6 +70,10 @@
   ],
   "LAST5": [
     [
+      "Sara Williams",
+      3825
+    ],
+    [
       "Alan Zickefoose",
       18250
     ],
@@ -80,18 +88,14 @@
     [
       "Dustin Stenta",
       14550
-    ],
-    [
-      "Alex Wing",
-      2500
     ]
   ],
   "OPPS": [
+    "Sara Williams",
     "Lori Zapata",
     "Robbie Carter",
     "Michelle Brady",
-    "David Lusby",
-    "Brendan Welsh"
+    "David Lusby"
   ],
   "TOP": [
     [
@@ -117,8 +121,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 716675,
-    "value": 683325,
+    "toGo": 712850,
+    "value": 687150,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
