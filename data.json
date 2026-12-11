@@ -58,12 +58,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 426875,
+      "value": 429875,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 261475,
+      "value": 264475,
       "accent": "#a77bff"
     },
     {
@@ -73,6 +73,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Geoffrey Forneret",
+      3000
+    ],
     [
       "Sara Williams",
       3825
@@ -88,18 +92,14 @@
     [
       "David Lusby",
       3500
-    ],
-    [
-      "Dustin Stenta",
-      14550
     ]
   ],
   "OPPS": [
+    "Kathy Dowdy",
     "Mark Hammonds",
     "Sara Williams",
     "Lori Zapata",
-    "Robbie Carter",
-    "Michelle Brady"
+    "Robbie Carter"
   ],
   "TOP": [
     [
@@ -125,8 +125,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 712850,
-    "value": 687150,
+    "toGo": 709850,
+    "value": 690150,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
