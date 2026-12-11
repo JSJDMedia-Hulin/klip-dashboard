@@ -1,20 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 579200,
+  "GAUGE_VALUE": 605725,
   "COLLECTED": 681448,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Mandy Corriea",
+      23025
+    ],
+    [
+      "Hart Probst",
+      3500
+    ]
+  ],
+  "DAILY_TOTAL": 26525,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 318925,
+      "value": 345450,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 214125,
+      "value": 240650,
       "accent": "#a77bff"
     },
     {
@@ -23,14 +32,24 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Mandy Corriea",
+      23025
+    ],
+    [
+      "Hart Probst",
+      3500
+    ]
+  ],
   "OPPS": [
+    "Maddie Rife",
     "Jeremy Reynolds"
   ],
   "TOP": [
     [
       "Hart Probst",
-      41100
+      44600
     ],
     [
       "Justin Vucina",
@@ -45,14 +64,14 @@
       31000
     ],
     [
-      "Alan Zickefoose",
-      22000
+      "Mandy Corriea",
+      28025
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 820800,
-    "value": 579200,
+    "toGo": 794275,
+    "value": 605725,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
