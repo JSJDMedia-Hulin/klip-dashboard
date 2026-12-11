@@ -4,45 +4,8 @@
   "GAUGE_VALUE": 579200,
   "COLLECTED": 672848,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Stacey Anderson",
-      15925
-    ],
-    [
-      "Mark Hammonds",
-      11000
-    ],
-    [
-      "Alan Zickefoose",
-      6500
-    ],
-    [
-      "Justin Vucina",
-      6250
-    ],
-    [
-      "David Lusby",
-      3500
-    ],
-    [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
-      "Sara Williams",
-      3000
-    ],
-    [
-      "Scott Busenbark",
-      3000
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ]
-  ],
-  "DAILY_TOTAL": 54675,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -60,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Justin Vucina",
-      6250
-    ],
-    [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
-      "Sara Williams",
-      3000
-    ],
-    [
-      "Mark Hammonds",
-      3000
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ]
-  ],
-  "OPPS": [
-    "Jeremy Reynolds",
-    "Liam Bayly",
-    "Blake Ladd",
-    "Liam Bayly",
-    "Geoffrey Forneret"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Hart Probst",
