@@ -1,17 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 690150,
+  "GAUGE_VALUE": 738150,
   "COLLECTED": 703598,
   "GOAL": 1400000,
   "DAILY": [
     [
-      "Mandy Corriea",
-      23025
+      "Alan Zickefoose",
+      66250
     ],
     [
-      "Alan Zickefoose",
-      18250
+      "Mandy Corriea",
+      23025
     ],
     [
       "Robbie Carter",
@@ -54,11 +54,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 110950,
+  "DAILY_TOTAL": 158950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 429875,
+      "value": 477875,
       "accent": "#38e1ff"
     },
     {
@@ -68,11 +68,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 165400,
+      "value": 213400,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Alan Zickefoose",
+      48000
+    ],
     [
       "Geoffrey Forneret",
       3000
@@ -88,10 +92,6 @@
     [
       "Seth Dyson",
       3500
-    ],
-    [
-      "David Lusby",
-      3500
     ]
   ],
   "OPPS": [
@@ -103,12 +103,12 @@
   ],
   "TOP": [
     [
-      "Hart Probst",
-      44600
+      "Alan Zickefoose",
+      88250
     ],
     [
-      "Alan Zickefoose",
-      40250
+      "Hart Probst",
+      44600
     ],
     [
       "Justin Vucina",
@@ -125,8 +125,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 709850,
-    "value": 690150,
+    "toGo": 661850,
+    "value": 738150,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
