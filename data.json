@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 853721,
-  "COLLECTED": 837817,
+  "GAUGE_VALUE": 861221,
+  "COLLECTED": 839275,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -30,6 +30,10 @@
       15000
     ],
     [
+      "Derek Rosenberg",
+      7500
+    ],
+    [
       "Chad Richart",
       3500
     ],
@@ -50,11 +54,11 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 115571,
+  "DAILY_TOTAL": 123071,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 115571,
+      "value": 123071,
       "accent": "#38e1ff"
     },
     {
@@ -70,6 +74,10 @@
   ],
   "LAST5": [
     [
+      "Derek Rosenberg",
+      7500
+    ],
+    [
       "Dustin Stenta",
       21250
     ],
@@ -84,18 +92,14 @@
     [
       "Oscar Tavares",
       2500
-    ],
-    [
-      "Seth Dyson",
-      1500
     ]
   ],
   "OPPS": [
+    "Lori Zapata",
+    "Brice Purkeypile",
     "Oscar Tavares",
     "Liam Bayly",
-    "Maria Hamidi",
-    "Brendan Welsh",
-    "Liam Bayly"
+    "Maria Hamidi"
   ],
   "TOP": [
     [
@@ -121,8 +125,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 546279,
-    "value": 853721,
+    "toGo": 538779,
+    "value": 861221,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
