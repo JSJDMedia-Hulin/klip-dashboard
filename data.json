@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 819521,
+  "GAUGE_VALUE": 823021,
   "COLLECTED": 827317,
   "GOAL": 1400000,
   "DAILY": [
@@ -26,20 +26,24 @@
       15000
     ],
     [
+      "Chad Richart",
+      3500
+    ],
+    [
       "Dustin Stenta",
       2000
     ]
   ],
-  "DAILY_TOTAL": 81371,
+  "DAILY_TOTAL": 84871,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 81371,
+      "value": 84871,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 35871,
+      "value": 39371,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Chad Richart",
+      3500
+    ],
     [
       "Kathy Dowdy",
       15300
@@ -64,18 +72,14 @@
     [
       "Aaron Allen",
       15000
-    ],
-    [
-      "William Zalstein",
-      1800
     ]
   ],
   "OPPS": [
+    "Aaron Moreland",
     "Lori Zapata",
     "Michelle Brady",
     "Aaron Moreland",
-    "Aaron Allen",
-    "Blake Ladd"
+    "Aaron Allen"
   ],
   "TOP": [
     [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 580479,
-    "value": 819521,
+    "toGo": 576979,
+    "value": 823021,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
