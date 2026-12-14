@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 804221,
+  "GAUGE_VALUE": 819521,
   "COLLECTED": 827317,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Justin Vucina",
       18771
+    ],
+    [
+      "Kathy Dowdy",
+      15300
     ],
     [
       "William Zalstein",
@@ -26,16 +30,16 @@
       2000
     ]
   ],
-  "DAILY_TOTAL": 66071,
+  "DAILY_TOTAL": 81371,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 66071,
+      "value": 81371,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 20571,
+      "value": 35871,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Kathy Dowdy",
+      15300
+    ],
     [
       "Justin Vucina",
       18771
@@ -60,10 +68,6 @@
     [
       "William Zalstein",
       1800
-    ],
-    [
-      "William Zalstein",
-      13500
     ]
   ],
   "OPPS": [
@@ -83,22 +87,22 @@
       15300
     ],
     [
+      "Kathy Dowdy",
+      15300
+    ],
+    [
       "Aaron Allen",
       15000
     ],
     [
       "David Lusby",
       15000
-    ],
-    [
-      "Dustin Stenta",
-      2000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 595779,
-    "value": 804221,
+    "toGo": 580479,
+    "value": 819521,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
