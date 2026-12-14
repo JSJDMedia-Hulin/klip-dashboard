@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 832471,
+  "GAUGE_VALUE": 853721,
   "COLLECTED": 837817,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Dustin Stenta",
+      23250
+    ],
     [
       "Justin Vucina",
       18771
@@ -42,19 +46,15 @@
       2500
     ],
     [
-      "Dustin Stenta",
-      2000
-    ],
-    [
       "Seth Dyson",
       1500
     ]
   ],
-  "DAILY_TOTAL": 94321,
+  "DAILY_TOTAL": 115571,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 94321,
+      "value": 115571,
       "accent": "#38e1ff"
     },
     {
@@ -70,6 +70,10 @@
   ],
   "LAST5": [
     [
+      "Dustin Stenta",
+      21250
+    ],
+    [
       "Sara Williams",
       2950
     ],
@@ -84,20 +88,20 @@
     [
       "Seth Dyson",
       1500
-    ],
-    [
-      "Chad Richart",
-      3500
     ]
   ],
   "OPPS": [
+    "Oscar Tavares",
     "Liam Bayly",
     "Maria Hamidi",
     "Brendan Welsh",
-    "Liam Bayly",
-    "Coleman Perret"
+    "Liam Bayly"
   ],
   "TOP": [
+    [
+      "Dustin Stenta",
+      23250
+    ],
     [
       "Justin Vucina",
       18771
@@ -113,16 +117,12 @@
     [
       "Aaron Allen",
       15000
-    ],
-    [
-      "David Lusby",
-      15000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 567529,
-    "value": 832471,
+    "toGo": 546279,
+    "value": 853721,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
