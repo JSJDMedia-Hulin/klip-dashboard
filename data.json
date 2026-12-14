@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 827021,
+  "GAUGE_VALUE": 829521,
   "COLLECTED": 827317,
   "GOAL": 1400000,
   "DAILY": [
@@ -30,6 +30,10 @@
       3500
     ],
     [
+      "Maddie Rife",
+      2500
+    ],
+    [
       "Oscar Tavares",
       2500
     ],
@@ -42,16 +46,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 88871,
+  "DAILY_TOTAL": 91371,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 88871,
+      "value": 91371,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 43371,
+      "value": 45871,
       "accent": "#a77bff"
     },
     {
@@ -61,6 +65,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Maddie Rife",
+      2500
+    ],
     [
       "Oscar Tavares",
       2500
@@ -76,18 +84,14 @@
     [
       "Kathy Dowdy",
       15300
-    ],
-    [
-      "Justin Vucina",
-      18771
     ]
   ],
   "OPPS": [
+    "Juan Pena",
     "Maria Hamidi",
     "Aaron Allen",
     "Lilly Wang",
-    "Armand Le Roux",
-    "Oscar Tavares"
+    "Armand Le Roux"
   ],
   "TOP": [
     [
@@ -113,8 +117,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 572979,
-    "value": 827021,
+    "toGo": 570479,
+    "value": 829521,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
