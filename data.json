@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 783450,
+  "GAUGE_VALUE": 785450,
   "COLLECTED": 819517,
   "GOAL": 1400000,
   "DAILY": [
@@ -16,13 +16,17 @@
     [
       "David Lusby",
       15000
+    ],
+    [
+      "Dustin Stenta",
+      2000
     ]
   ],
-  "DAILY_TOTAL": 45300,
+  "DAILY_TOTAL": 47300,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 45300,
+      "value": 47300,
       "accent": "#38e1ff"
     },
     {
@@ -32,11 +36,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 43500,
+      "value": 45500,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Dustin Stenta",
+      2000
+    ],
     [
       "Aaron Allen",
       15000
@@ -73,12 +81,16 @@
     [
       "David Lusby",
       15000
+    ],
+    [
+      "Dustin Stenta",
+      2000
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 616550,
-    "value": 783450,
+    "toGo": 614550,
+    "value": 785450,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
