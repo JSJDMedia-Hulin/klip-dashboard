@@ -1,17 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 861221,
+  "GAUGE_VALUE": 885221,
   "COLLECTED": 839275,
   "GOAL": 1400000,
   "DAILY": [
     [
-      "Dustin Stenta",
-      23250
+      "Justin Vucina",
+      30771
     ],
     [
-      "Justin Vucina",
-      18771
+      "Dustin Stenta",
+      23250
     ],
     [
       "Kathy Dowdy",
@@ -28,6 +28,10 @@
     [
       "David Lusby",
       15000
+    ],
+    [
+      "Jeff Kitchen",
+      12000
     ],
     [
       "Derek Rosenberg",
@@ -54,11 +58,11 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 123071,
+  "DAILY_TOTAL": 147071,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 123071,
+      "value": 147071,
       "accent": "#38e1ff"
     },
     {
@@ -68,11 +72,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 66750,
+      "value": 90750,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Justin Vucina",
+      12000
+    ],
     [
       "Derek Rosenberg",
       7500
@@ -88,10 +96,6 @@
     [
       "Maddie Rife",
       2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
     ]
   ],
   "OPPS": [
@@ -103,12 +107,12 @@
   ],
   "TOP": [
     [
-      "Dustin Stenta",
-      23250
+      "Justin Vucina",
+      30771
     ],
     [
-      "Justin Vucina",
-      18771
+      "Dustin Stenta",
+      23250
     ],
     [
       "William Zalstein",
@@ -125,8 +129,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 538779,
-    "value": 861221,
+    "toGo": 514779,
+    "value": 885221,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
