@@ -1,25 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 751650,
+  "GAUGE_VALUE": 753450,
   "COLLECTED": 726308,
   "GOAL": 1400000,
   "DAILY": [
     [
       "William Zalstein",
-      13500
+      15300
     ]
   ],
-  "DAILY_TOTAL": 13500,
+  "DAILY_TOTAL": 15300,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 13500,
+      "value": 15300,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 0,
+      "value": 1800,
       "accent": "#a77bff"
     },
     {
@@ -31,23 +31,29 @@
   "LAST5": [
     [
       "William Zalstein",
+      1800
+    ],
+    [
+      "William Zalstein",
       13500
     ]
   ],
   "OPPS": [
+    "William Zalstein",
+    "Juan Pena",
     "Maddie Rife",
     "Oscar Tavares"
   ],
   "TOP": [
     [
       "William Zalstein",
-      13500
+      15300
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 648350,
-    "value": 751650,
+    "toGo": 646550,
+    "value": 753450,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
