@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 829521,
+  "GAUGE_VALUE": 832471,
   "COLLECTED": 837817,
   "GOAL": 1400000,
   "DAILY": [
@@ -30,6 +30,10 @@
       3500
     ],
     [
+      "Sara Williams",
+      2950
+    ],
+    [
       "Maddie Rife",
       2500
     ],
@@ -46,16 +50,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 91371,
+  "DAILY_TOTAL": 94321,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 91371,
+      "value": 94321,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 45871,
+      "value": 48821,
       "accent": "#a77bff"
     },
     {
@@ -65,6 +69,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Sara Williams",
+      2950
+    ],
     [
       "Maddie Rife",
       2500
@@ -80,18 +88,14 @@
     [
       "Chad Richart",
       3500
-    ],
-    [
-      "Kathy Dowdy",
-      15300
     ]
   ],
   "OPPS": [
     "Liam Bayly",
-    "Coleman Perret",
     "Maria Hamidi",
-    "Juan Pena",
-    "Maria Hamidi"
+    "Brendan Welsh",
+    "Liam Bayly",
+    "Coleman Perret"
   ],
   "TOP": [
     [
@@ -117,8 +121,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 570479,
-    "value": 829521,
+    "toGo": 567529,
+    "value": 832471,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
