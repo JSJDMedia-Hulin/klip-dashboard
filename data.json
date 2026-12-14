@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 824521,
+  "GAUGE_VALUE": 827021,
   "COLLECTED": 827317,
   "GOAL": 1400000,
   "DAILY": [
@@ -30,6 +30,10 @@
       3500
     ],
     [
+      "Oscar Tavares",
+      2500
+    ],
+    [
       "Dustin Stenta",
       2000
     ],
@@ -38,16 +42,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 86371,
+  "DAILY_TOTAL": 88871,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 86371,
+      "value": 88871,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 40871,
+      "value": 43371,
       "accent": "#a77bff"
     },
     {
@@ -57,6 +61,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Oscar Tavares",
+      2500
+    ],
     [
       "Seth Dyson",
       1500
@@ -72,18 +80,14 @@
     [
       "Justin Vucina",
       18771
-    ],
-    [
-      "Dustin Stenta",
-      2000
     ]
   ],
   "OPPS": [
+    "Maria Hamidi",
+    "Aaron Allen",
+    "Lilly Wang",
     "Armand Le Roux",
-    "Oscar Tavares",
-    "Seth Dyson",
-    "Aaron Moreland",
-    "Lori Zapata"
+    "Oscar Tavares"
   ],
   "TOP": [
     [
@@ -109,8 +113,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 575479,
-    "value": 824521,
+    "toGo": 572979,
+    "value": 827021,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
