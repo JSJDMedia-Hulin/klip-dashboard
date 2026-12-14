@@ -14,7 +14,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 7022,
+      "value": 0,
       "accent": "#a77bff"
     },
     {
@@ -23,13 +23,9 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Suresh Gochar",
-      7020
-    ]
-  ],
+  "LAST5": [],
   "OPPS": [
+    "Oscar Tavares",
     "Suresh Gochar"
   ],
   "TOP": [],
