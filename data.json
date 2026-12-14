@@ -1,15 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 738150,
+  "GAUGE_VALUE": 751650,
   "COLLECTED": 726308,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "William Zalstein",
+      13500
+    ]
+  ],
+  "DAILY_TOTAL": 13500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 0,
+      "value": 13500,
       "accent": "#38e1ff"
     },
     {
@@ -19,20 +24,30 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 0,
+      "value": 13500,
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
-  "OPPS": [
-    "Oscar Tavares",
-    "Suresh Gochar"
+  "LAST5": [
+    [
+      "William Zalstein",
+      13500
+    ]
   ],
-  "TOP": [],
+  "OPPS": [
+    "Maddie Rife",
+    "Oscar Tavares"
+  ],
+  "TOP": [
+    [
+      "William Zalstein",
+      13500
+    ]
+  ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 661850,
-    "value": 738150,
+    "toGo": 648350,
+    "value": 751650,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
