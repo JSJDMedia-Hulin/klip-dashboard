@@ -2,127 +2,37 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 738150,
-  "COLLECTED": 703598,
+  "COLLECTED": 726308,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Alan Zickefoose",
-      66250
-    ],
-    [
-      "Mandy Corriea",
-      23025
-    ],
-    [
-      "Robbie Carter",
-      18250
-    ],
-    [
-      "Coleman Perret",
-      14550
-    ],
-    [
-      "Dustin Stenta",
-      14550
-    ],
-    [
-      "Sara Williams",
-      3825
-    ],
-    [
-      "David Lusby",
-      3500
-    ],
-    [
-      "Hart Probst",
-      3500
-    ],
-    [
-      "Seth Dyson",
-      3500
-    ],
-    [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
-      "Alex Wing",
-      2500
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ]
-  ],
-  "DAILY_TOTAL": 158950,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 477875,
+      "value": 0,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 264475,
+      "value": 7022,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 213400,
+      "value": 0,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
     [
-      "Alan Zickefoose",
-      48000
-    ],
-    [
-      "Geoffrey Forneret",
-      3000
-    ],
-    [
-      "Sara Williams",
-      3825
-    ],
-    [
-      "Alan Zickefoose",
-      18250
-    ],
-    [
-      "Seth Dyson",
-      3500
+      "Suresh Gochar",
+      7020
     ]
   ],
   "OPPS": [
-    "Oscar Tavares",
-    "Michelle Brady",
-    "Kathy Dowdy",
-    "Mark Hammonds",
-    "Sara Williams"
+    "Suresh Gochar"
   ],
-  "TOP": [
-    [
-      "Alan Zickefoose",
-      88250
-    ],
-    [
-      "Hart Probst",
-      44600
-    ],
-    [
-      "Justin Vucina",
-      39400
-    ],
-    [
-      "Kathy Dowdy",
-      31200
-    ],
-    [
-      "Aaron Allen",
-      31000
-    ]
-  ],
+  "TOP": [],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
     "toGo": 661850,
