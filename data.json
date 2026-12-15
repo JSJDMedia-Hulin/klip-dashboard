@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1083796,
+  "GAUGE_VALUE": 1093071,
   "COLLECTED": 983090,
   "GOAL": 1400000,
   "DAILY": [
@@ -56,18 +56,22 @@
     [
       "Maddie Rife",
       2500
+    ],
+    [
+      "Brendan Welsh",
+      1275
     ]
   ],
-  "DAILY_TOTAL": 206575,
+  "DAILY_TOTAL": 207850,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 345646,
+      "value": 354921,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 189896,
+      "value": 197896,
       "accent": "#a77bff"
     },
     {
@@ -77,6 +81,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Brendan Welsh",
+      1275
+    ],
     [
       "Jeremy Reynolds",
       5000
@@ -92,18 +100,14 @@
     [
       "Kathy Dowdy",
       3950
-    ],
-    [
-      "Mandy Corriea",
-      2500
     ]
   ],
   "OPPS": [
+    "Coleman Perret",
+    "Alan Zickefoose",
     "Maria Hamidi",
     "Maddie Rife",
-    "Geoffrey Forneret",
-    "Seth Dyson",
-    "Oscar Tavares"
+    "Geoffrey Forneret"
   ],
   "TOP": [
     [
@@ -129,8 +133,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 308204,
-    "value": 1091796,
+    "toGo": 306929,
+    "value": 1093071,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
