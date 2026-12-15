@@ -18,6 +18,10 @@
       25500
     ],
     [
+      "Sara Williams",
+      6800
+    ],
+    [
       "William Zalstein",
       6000
     ],
@@ -30,7 +34,7 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 146950,
+  "DAILY_TOTAL": 153750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -39,7 +43,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 143271,
+      "value": 150071,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Sara Williams",
+      6800
+    ],
     [
       "Dustin Stenta",
       60000
@@ -64,18 +72,14 @@
     [
       "Michelle Troupe",
       2975
-    ],
-    [
-      "Mark Hammonds",
-      47000
     ]
   ],
   "OPPS": [
+    "Justin Vucina",
     "Lori Zapata",
     "Justin Vucina",
     "Justin Vucina",
-    "Liam Bayly",
-    "Armand Le Roux"
+    "Liam Bayly"
   ],
   "TOP": [
     [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 367829,
-    "value": 1032171,
+    "toGo": 361029,
+    "value": 1038971,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
