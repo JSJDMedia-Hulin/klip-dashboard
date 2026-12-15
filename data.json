@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1032171,
+  "GAUGE_VALUE": 1038971,
   "COLLECTED": 937720,
   "GOAL": 1400000,
   "DAILY": [
@@ -38,7 +38,7 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 294021,
+      "value": 300821,
       "accent": "#38e1ff"
     },
     {
@@ -75,11 +75,11 @@
     ]
   ],
   "OPPS": [
+    "Tan Gangani",
+    "Lilly Wang",
     "Justin Vucina",
     "Lori Zapata",
-    "Justin Vucina",
-    "Justin Vucina",
-    "Liam Bayly"
+    "Justin Vucina"
   ],
   "TOP": [
     [
