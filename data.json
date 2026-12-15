@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 943696,
+  "GAUGE_VALUE": 946671,
   "COLLECTED": 906809,
   "GOAL": 1400000,
   "DAILY": [
@@ -15,23 +15,23 @@
     ],
     [
       "Michelle Troupe",
-      2975
+      5950
     ],
     [
       "Maddie Rife",
       2500
     ]
   ],
-  "DAILY_TOTAL": 58475,
+  "DAILY_TOTAL": 61450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 205546,
+      "value": 208521,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 114796,
+      "value": 117771,
       "accent": "#a77bff"
     },
     {
@@ -41,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Michelle Troupe",
+      2975
+    ],
     [
       "Michelle Troupe",
       2975
@@ -59,11 +63,11 @@
     ]
   ],
   "OPPS": [
+    "Liam Bayly",
     "Armand Le Roux",
     "Mark Hammonds",
     "Geoffrey Forneret",
-    "Sara Williams",
-    "Juan Pena"
+    "Sara Williams"
   ],
   "TOP": [
     [
@@ -89,8 +93,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 456304,
-    "value": 943696,
+    "toGo": 453329,
+    "value": 946671,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
