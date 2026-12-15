@@ -34,12 +34,20 @@
       5950
     ],
     [
+      "Jeremy Reynolds",
+      5000
+    ],
+    [
       "Mandy Corriea",
       5000
     ],
     [
       "Kathy Dowdy",
       3950
+    ],
+    [
+      "Michelle Brady",
+      3000
     ],
     [
       "Derek Rosenberg",
@@ -50,7 +58,7 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 198575,
+  "DAILY_TOTAL": 206575,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -70,6 +78,14 @@
   ],
   "LAST5": [
     [
+      "Jeremy Reynolds",
+      5000
+    ],
+    [
+      "Michelle Brady",
+      3000
+    ],
+    [
       "Brittany Jackson",
       18225
     ],
@@ -80,14 +96,6 @@
     [
       "Mandy Corriea",
       2500
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ],
-    [
-      "William Zalstein",
-      15150
     ]
   ],
   "OPPS": [
@@ -121,8 +129,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 316204,
-    "value": 1083796,
+    "toGo": 308204,
+    "value": 1091796,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
