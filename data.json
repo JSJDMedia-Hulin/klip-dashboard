@@ -2,63 +2,10 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 885221,
-  "COLLECTED": 839275,
+  "COLLECTED": 842775,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Justin Vucina",
-      30771
-    ],
-    [
-      "Dustin Stenta",
-      23250
-    ],
-    [
-      "Kathy Dowdy",
-      15300
-    ],
-    [
-      "William Zalstein",
-      15300
-    ],
-    [
-      "Aaron Allen",
-      15000
-    ],
-    [
-      "David Lusby",
-      15000
-    ],
-    [
-      "Jeff Kitchen",
-      12000
-    ],
-    [
-      "Derek Rosenberg",
-      7500
-    ],
-    [
-      "Chad Richart",
-      3500
-    ],
-    [
-      "Sara Williams",
-      2950
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ],
-    [
-      "Seth Dyson",
-      1500
-    ]
-  ],
-  "DAILY_TOTAL": 147071,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -76,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Justin Vucina",
-      12000
-    ],
-    [
-      "Derek Rosenberg",
-      7500
-    ],
-    [
-      "Dustin Stenta",
-      21250
-    ],
-    [
-      "Sara Williams",
-      2950
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ]
-  ],
-  "OPPS": [
-    "Lori Zapata",
-    "Brice Purkeypile",
-    "Oscar Tavares",
-    "Liam Bayly",
-    "Maria Hamidi"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Justin Vucina",
