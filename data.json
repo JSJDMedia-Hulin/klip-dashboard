@@ -14,11 +14,15 @@
       6000
     ],
     [
+      "Michelle Troupe",
+      2975
+    ],
+    [
       "Maddie Rife",
       2500
     ]
   ],
-  "DAILY_TOTAL": 55500,
+  "DAILY_TOTAL": 58475,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -38,6 +42,10 @@
   ],
   "LAST5": [
     [
+      "Michelle Troupe",
+      2975
+    ],
+    [
       "Mark Hammonds",
       47000
     ],
@@ -51,11 +59,11 @@
     ]
   ],
   "OPPS": [
+    "Armand Le Roux",
+    "Mark Hammonds",
     "Geoffrey Forneret",
     "Sara Williams",
-    "Juan Pena",
-    "Mandy Corriea",
-    "Tan Gangani"
+    "Juan Pena"
   ],
   "TOP": [
     [
@@ -81,8 +89,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 459279,
-    "value": 940721,
+    "toGo": 456304,
+    "value": 943696,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
