@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1056621,
-  "COLLECTED": 981090,
+  "GAUGE_VALUE": 1065571,
+  "COLLECTED": 983090,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -36,18 +36,22 @@
     [
       "Maddie Rife",
       2500
+    ],
+    [
+      "Mandy Corriea",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 171400,
+  "DAILY_TOTAL": 173900,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 318471,
+      "value": 327421,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 162721,
+      "value": 171671,
       "accent": "#a77bff"
     },
     {
@@ -57,6 +61,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Mandy Corriea",
+      2500
+    ],
     [
       "William Zalstein",
       15150
@@ -72,18 +80,14 @@
     [
       "Dustin Stenta",
       60000
-    ],
-    [
-      "David Lusby",
-      25500
     ]
   ],
   "OPPS": [
-    "Blake Ladd",
-    "William Zalstein",
-    "Aaron Moreland",
-    "Tan Gangani",
-    "Lilly Wang"
+    "Mandy Corriea",
+    "Mandy Corriea",
+    "Sara Williams",
+    "Kathy Dowdy",
+    "Aaron Allen"
   ],
   "TOP": [
     [
@@ -109,8 +113,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 343379,
-    "value": 1056621,
+    "toGo": 340879,
+    "value": 1059121,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
