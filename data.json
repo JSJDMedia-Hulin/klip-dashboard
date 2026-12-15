@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1041471,
+  "GAUGE_VALUE": 1056621,
   "COLLECTED": 981090,
   "GOAL": 1400000,
   "DAILY": [
@@ -18,12 +18,12 @@
       25500
     ],
     [
-      "Sara Williams",
-      6800
+      "William Zalstein",
+      21150
     ],
     [
-      "William Zalstein",
-      6000
+      "Sara Williams",
+      6800
     ],
     [
       "Michelle Troupe",
@@ -38,25 +38,29 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 156250,
+  "DAILY_TOTAL": 171400,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 303321,
+      "value": 318471,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 152571,
+      "value": 162721,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 150750,
+      "value": 155750,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "William Zalstein",
+      15150
+    ],
     [
       "Derek Rosenberg",
       2500
@@ -72,10 +76,6 @@
     [
       "David Lusby",
       25500
-    ],
-    [
-      "Michelle Troupe",
-      2975
     ]
   ],
   "OPPS": [
@@ -99,18 +99,18 @@
       40500
     ],
     [
-      "Justin Vucina",
-      30771
+      "William Zalstein",
+      36450
     ],
     [
-      "William Zalstein",
-      21300
+      "Justin Vucina",
+      30771
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 358529,
-    "value": 1041471,
+    "toGo": 343379,
+    "value": 1056621,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
