@@ -1,20 +1,24 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 891221,
+  "GAUGE_VALUE": 893721,
   "COLLECTED": 842775,
   "GOAL": 1400000,
   "DAILY": [
     [
       "William Zalstein",
       6000
+    ],
+    [
+      "Maddie Rife",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 6000,
+  "DAILY_TOTAL": 8500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 153071,
+      "value": 155571,
       "accent": "#38e1ff"
     },
     {
@@ -30,14 +34,20 @@
   ],
   "LAST5": [
     [
+      "Maddie Rife",
+      2500
+    ],
+    [
       "William Zalstein",
       6000
     ]
   ],
   "OPPS": [
+    "Sara Williams",
+    "Juan Pena",
+    "Mandy Corriea",
     "Tan Gangani",
-    "Dustin Stenta",
-    "Alan Zickefoose"
+    "Dustin Stenta"
   ],
   "TOP": [
     [
@@ -63,8 +73,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 508779,
-    "value": 891221,
+    "toGo": 506279,
+    "value": 893721,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
