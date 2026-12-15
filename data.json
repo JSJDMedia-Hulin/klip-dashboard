@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 885221,
+  "GAUGE_VALUE": 891221,
   "COLLECTED": 842775,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "William Zalstein",
+      6000
+    ]
+  ],
+  "DAILY_TOTAL": 6000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 147071,
+      "value": 153071,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 56321,
+      "value": 62321,
       "accent": "#a77bff"
     },
     {
@@ -23,7 +28,12 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "William Zalstein",
+      6000
+    ]
+  ],
   "OPPS": [
     "Tan Gangani",
     "Dustin Stenta",
@@ -40,7 +50,7 @@
     ],
     [
       "William Zalstein",
-      15300
+      21300
     ],
     [
       "Kathy Dowdy",
@@ -53,8 +63,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 514779,
-    "value": 885221,
+    "toGo": 508779,
+    "value": 891221,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
