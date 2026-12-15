@@ -30,19 +30,23 @@
       5950
     ],
     [
+      "Mandy Corriea",
+      5000
+    ],
+    [
+      "Kathy Dowdy",
+      3950
+    ],
+    [
       "Derek Rosenberg",
       2500
     ],
     [
       "Maddie Rife",
       2500
-    ],
-    [
-      "Mandy Corriea",
-      2500
     ]
   ],
-  "DAILY_TOTAL": 173900,
+  "DAILY_TOTAL": 180350,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -62,6 +66,14 @@
   ],
   "LAST5": [
     [
+      "Kathy Dowdy",
+      3950
+    ],
+    [
+      "Mandy Corriea",
+      2500
+    ],
+    [
       "Mandy Corriea",
       2500
     ],
@@ -72,22 +84,14 @@
     [
       "Derek Rosenberg",
       2500
-    ],
-    [
-      "Sara Williams",
-      6800
-    ],
-    [
-      "Dustin Stenta",
-      60000
     ]
   ],
   "OPPS": [
+    "Stacey Anderson",
     "Mandy Corriea",
     "Mandy Corriea",
     "Sara Williams",
-    "Kathy Dowdy",
-    "Aaron Allen"
+    "Kathy Dowdy"
   ],
   "TOP": [
     [
@@ -113,8 +117,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 340879,
-    "value": 1059121,
+    "toGo": 334429,
+    "value": 1065571,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
