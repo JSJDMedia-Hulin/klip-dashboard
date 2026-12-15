@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 946671,
-  "COLLECTED": 906809,
+  "GAUGE_VALUE": 972171,
+  "COLLECTED": 925099,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Mark Hammonds",
       47000
+    ],
+    [
+      "David Lusby",
+      25500
     ],
     [
       "William Zalstein",
@@ -22,16 +26,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 61450,
+  "DAILY_TOTAL": 86950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 208521,
+      "value": 234021,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 117771,
+      "value": 143271,
       "accent": "#a77bff"
     },
     {
@@ -41,6 +45,10 @@
     }
   ],
   "LAST5": [
+    [
+      "David Lusby",
+      25500
+    ],
     [
       "Michelle Troupe",
       2975
@@ -56,10 +64,6 @@
     [
       "Maddie Rife",
       2500
-    ],
-    [
-      "William Zalstein",
-      6000
     ]
   ],
   "OPPS": [
@@ -75,6 +79,10 @@
       47000
     ],
     [
+      "David Lusby",
+      40500
+    ],
+    [
       "Justin Vucina",
       30771
     ],
@@ -85,16 +93,12 @@
     [
       "William Zalstein",
       21300
-    ],
-    [
-      "Kathy Dowdy",
-      15300
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 453329,
-    "value": 946671,
+    "toGo": 427829,
+    "value": 972171,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
