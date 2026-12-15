@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 940721,
+  "GAUGE_VALUE": 943696,
   "COLLECTED": 906809,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Mark Hammonds",
+      47000
+    ],
     [
       "William Zalstein",
       6000
@@ -14,16 +18,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 8500,
+  "DAILY_TOTAL": 55500,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 202571,
+      "value": 205546,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 111821,
+      "value": 114796,
       "accent": "#a77bff"
     },
     {
@@ -34,6 +38,10 @@
   ],
   "LAST5": [
     [
+      "Mark Hammonds",
+      47000
+    ],
+    [
       "Maddie Rife",
       2500
     ],
@@ -43,11 +51,11 @@
     ]
   ],
   "OPPS": [
+    "Geoffrey Forneret",
     "Sara Williams",
     "Juan Pena",
     "Mandy Corriea",
-    "Tan Gangani",
-    "Dustin Stenta"
+    "Tan Gangani"
   ],
   "TOP": [
     [
@@ -73,8 +81,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 506279,
-    "value": 893721,
+    "toGo": 459279,
+    "value": 940721,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
