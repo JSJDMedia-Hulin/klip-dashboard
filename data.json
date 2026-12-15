@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 972171,
-  "COLLECTED": 925099,
+  "GAUGE_VALUE": 1032171,
+  "COLLECTED": 937720,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Dustin Stenta",
+      60000
+    ],
     [
       "Mark Hammonds",
       47000
@@ -26,11 +30,11 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 86950,
+  "DAILY_TOTAL": 146950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 234021,
+      "value": 294021,
       "accent": "#38e1ff"
     },
     {
@@ -40,11 +44,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 90750,
+      "value": 150750,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Dustin Stenta",
+      60000
+    ],
     [
       "David Lusby",
       25500
@@ -60,20 +68,20 @@
     [
       "Mark Hammonds",
       47000
-    ],
-    [
-      "Maddie Rife",
-      2500
     ]
   ],
   "OPPS": [
+    "Lori Zapata",
     "Justin Vucina",
     "Justin Vucina",
     "Liam Bayly",
-    "Armand Le Roux",
-    "Mark Hammonds"
+    "Armand Le Roux"
   ],
   "TOP": [
+    [
+      "Dustin Stenta",
+      83250
+    ],
     [
       "Mark Hammonds",
       47000
@@ -87,18 +95,14 @@
       30771
     ],
     [
-      "Dustin Stenta",
-      23250
-    ],
-    [
       "William Zalstein",
       21300
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 427829,
-    "value": 972171,
+    "toGo": 367829,
+    "value": 1032171,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
