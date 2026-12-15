@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 893721,
-  "COLLECTED": 842775,
+  "GAUGE_VALUE": 940721,
+  "COLLECTED": 906809,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -18,12 +18,12 @@
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 155571,
+      "value": 202571,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 64821,
+      "value": 111821,
       "accent": "#a77bff"
     },
     {
@@ -51,6 +51,10 @@
   ],
   "TOP": [
     [
+      "Mark Hammonds",
+      47000
+    ],
+    [
       "Justin Vucina",
       30771
     ],
@@ -65,10 +69,6 @@
     [
       "Kathy Dowdy",
       15300
-    ],
-    [
-      "Aaron Allen",
-      15000
     ]
   ],
   "BANNER": {
