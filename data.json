@@ -2,7 +2,7 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 1041471,
-  "COLLECTED": 937720,
+  "COLLECTED": 981090,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -79,11 +79,11 @@
     ]
   ],
   "OPPS": [
+    "Aaron Moreland",
     "Tan Gangani",
     "Lilly Wang",
     "Justin Vucina",
-    "Lori Zapata",
-    "Justin Vucina"
+    "Lori Zapata"
   ],
   "TOP": [
     [
