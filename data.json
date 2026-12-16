@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1217824,
+  "GAUGE_VALUE": 1228324,
   "COLLECTED": 1045190,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,12 +14,12 @@
       23591
     ],
     [
-      "Blake Ladd",
-      10000
+      "Brittany Jackson",
+      13200
     ],
     [
-      "Brittany Jackson",
-      9700
+      "Blake Ladd",
+      10000
     ],
     [
       "Chad Richart",
@@ -34,8 +34,16 @@
       5000
     ],
     [
+      "Geoffrey Forneret",
+      5000
+    ],
+    [
       "Scott Busenbark",
       3500
+    ],
+    [
+      "Michelle Brady",
+      3275
     ],
     [
       "Dustin Stenta",
@@ -58,24 +66,20 @@
       2500
     ],
     [
-      "Michelle Brady",
-      1275
-    ],
-    [
       "Lori Krueger",
       950
     ]
   ],
-  "DAILY_TOTAL": 124754,
+  "DAILY_TOTAL": 135254,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 479674,
+      "value": 490174,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 272674,
+      "value": 283174,
       "accent": "#a77bff"
     },
     {
@@ -86,32 +90,32 @@
   ],
   "LAST5": [
     [
-      "Mandy Corriea",
-      2500
+      "Michelle Brady",
+      2000
     ],
     [
       "Brittany Jackson",
       3500
     ],
     [
-      "Maddie Rife",
+      "Geoffrey Forneret",
+      5000
+    ],
+    [
+      "Mandy Corriea",
       2500
     ],
     [
-      "Michelle Troupe",
-      1913
-    ],
-    [
-      "Kathy Dowdy",
-      20466
+      "Brittany Jackson",
+      3500
     ]
   ],
   "OPPS": [
-    "Brendan Welsh",
-    "Lilly Wang",
-    "Michelle Troupe",
+    "Juan Pena",
+    "Oscar Tavares",
     "Michelle Brady",
-    "Oscar Tavares"
+    "Stacey Anderson",
+    "Brendan Welsh"
   ],
   "TOP": [
     [
@@ -137,8 +141,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 182176,
-    "value": 1217824,
+    "toGo": 171676,
+    "value": 1228324,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
