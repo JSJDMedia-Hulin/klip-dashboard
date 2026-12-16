@@ -1,15 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1093071,
-  "COLLECTED": 1009340,
+  "GAUGE_VALUE": 1138071,
+  "COLLECTED": 1020940,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Hart Probst",
+      45000
+    ]
+  ],
+  "DAILY_TOTAL": 45000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 354921,
+      "value": 399921,
       "accent": "#38e1ff"
     },
     {
@@ -23,8 +28,14 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Hart Probst",
+      45000
+    ]
+  ],
   "OPPS": [
+    "Geoffrey Forneret",
     "Justin Vucina",
     "Mandy Corriea"
   ],
@@ -38,22 +49,22 @@
       47000
     ],
     [
+      "Hart Probst",
+      45000
+    ],
+    [
       "David Lusby",
       40500
     ],
     [
       "William Zalstein",
       36450
-    ],
-    [
-      "Justin Vucina",
-      30771
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 306929,
-    "value": 1093071,
+    "toGo": 261929,
+    "value": 1138071,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
