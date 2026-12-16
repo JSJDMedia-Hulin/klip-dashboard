@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1209324,
+  "GAUGE_VALUE": 1211824,
   "COLLECTED": 1045190,
   "GOAL": 1400000,
   "DAILY": [
@@ -50,6 +50,10 @@
       2750
     ],
     [
+      "Maddie Rife",
+      2500
+    ],
+    [
       "Michelle Brady",
       1275
     ],
@@ -58,16 +62,16 @@
       950
     ]
   ],
-  "DAILY_TOTAL": 116254,
+  "DAILY_TOTAL": 118754,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 471174,
+      "value": 473674,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 264174,
+      "value": 266674,
       "accent": "#a77bff"
     },
     {
@@ -77,6 +81,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Maddie Rife",
+      2500
+    ],
     [
       "Michelle Troupe",
       1913
@@ -92,10 +100,6 @@
     [
       "Tan Gangani",
       2750
-    ],
-    [
-      "Lori Krueger",
-      950
     ]
   ],
   "OPPS": [
@@ -129,8 +133,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 190676,
-    "value": 1209324,
+    "toGo": 188176,
+    "value": 1211824,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
