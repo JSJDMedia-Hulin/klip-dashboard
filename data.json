@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1306324,
+  "GAUGE_VALUE": 1315574,
   "COLLECTED": 1052815,
   "GOAL": 1400000,
   "DAILY": [
@@ -30,6 +30,14 @@
       10000
     ],
     [
+      "Geoffrey Forneret",
+      7750
+    ],
+    [
+      "Mandy Corriea",
+      7500
+    ],
+    [
       "Chad Richart",
       6500
     ],
@@ -39,10 +47,6 @@
     ],
     [
       "David Lusby",
-      5000
-    ],
-    [
-      "Geoffrey Forneret",
       5000
     ],
     [
@@ -70,24 +74,24 @@
       2500
     ],
     [
-      "Mandy Corriea",
-      2500
+      "Juan Pena",
+      1500
     ],
     [
       "Lori Krueger",
       950
     ]
   ],
-  "DAILY_TOTAL": 213254,
+  "DAILY_TOTAL": 222504,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 568174,
+      "value": 577424,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 289174,
+      "value": 298424,
       "accent": "#a77bff"
     },
     {
@@ -98,32 +102,32 @@
   ],
   "LAST5": [
     [
+      "Juan Pena",
+      1500
+    ],
+    [
+      "Mandy Corriea",
+      5000
+    ],
+    [
+      "Geoffrey Forneret",
+      2750
+    ],
+    [
       "Brittany Jackson",
       3000
     ],
     [
       "Alan Zickefoose",
       37500
-    ],
-    [
-      "Michelle Brady",
-      2000
-    ],
-    [
-      "Brittany Jackson",
-      3500
-    ],
-    [
-      "Geoffrey Forneret",
-      5000
     ]
   ],
   "OPPS": [
+    "Oscar Tavares",
     "Geoffrey Forneret",
     "Stacey Anderson",
     "Brittany Jackson",
-    "Stacey Anderson",
-    "Juan Pena"
+    "Stacey Anderson"
   ],
   "TOP": [
     [
@@ -149,8 +153,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 93676,
-    "value": 1306324,
+    "toGo": 84426,
+    "value": 1315574,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
