@@ -1,13 +1,21 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1228324,
+  "GAUGE_VALUE": 1303324,
   "COLLECTED": 1052815,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Hart Probst",
       45000
+    ],
+    [
+      "Alan Zickefoose",
+      37500
+    ],
+    [
+      "Sara Williams",
+      37500
     ],
     [
       "Kathy Dowdy",
@@ -70,16 +78,16 @@
       950
     ]
   ],
-  "DAILY_TOTAL": 135254,
+  "DAILY_TOTAL": 210254,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 490174,
+      "value": 565174,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 283174,
+      "value": 286174,
       "accent": "#a77bff"
     },
     {
@@ -89,6 +97,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alan Zickefoose",
+      37500
+    ],
     [
       "Michelle Brady",
       2000
@@ -104,10 +116,6 @@
     [
       "Mandy Corriea",
       2500
-    ],
-    [
-      "Brittany Jackson",
-      3500
     ]
   ],
   "OPPS": [
@@ -123,6 +131,10 @@
       86375
     ],
     [
+      "Sara Williams",
+      47250
+    ],
+    [
       "Mark Hammonds",
       47000
     ],
@@ -133,16 +145,12 @@
     [
       "Hart Probst",
       45000
-    ],
-    [
-      "Kathy Dowdy",
-      42841
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 171676,
-    "value": 1228324,
+    "toGo": 96676,
+    "value": 1303324,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
