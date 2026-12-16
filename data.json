@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1142271,
+  "GAUGE_VALUE": 1146271,
   "COLLECTED": 1020940,
   "GOAL": 1400000,
   "DAILY": [
@@ -11,23 +11,23 @@
     ],
     [
       "Brittany Jackson",
-      2200
+      6200
     ],
     [
       "Lori Zapata",
       2000
     ]
   ],
-  "DAILY_TOTAL": 49200,
+  "DAILY_TOTAL": 53200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 404121,
+      "value": 408121,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 203371,
+      "value": 207371,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +37,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Brittany Jackson",
+      4000
+    ],
     [
       "Lori Zapata",
       2000
@@ -81,8 +85,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 257729,
-    "value": 1142271,
+    "toGo": 253729,
+    "value": 1146271,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
