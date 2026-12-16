@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1180696,
-  "COLLECTED": 1036190,
+  "GAUGE_VALUE": 1207412,
+  "COLLECTED": 1040190,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Hart Probst",
       45000
+    ],
+    [
+      "Kathy Dowdy",
+      23591
     ],
     [
       "Blake Ladd",
@@ -34,6 +38,10 @@
       3500
     ],
     [
+      "Dustin Stenta",
+      3125
+    ],
+    [
       "Tan Gangani",
       2750
     ],
@@ -50,11 +58,11 @@
       950
     ]
   ],
-  "DAILY_TOTAL": 87625,
+  "DAILY_TOTAL": 114341,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 442546,
+      "value": 469262,
       "accent": "#38e1ff"
     },
     {
@@ -70,6 +78,14 @@
   ],
   "LAST5": [
     [
+      "Kathy Dowdy",
+      20466
+    ],
+    [
+      "Dustin Stenta",
+      3125
+    ],
+    [
       "Tan Gangani",
       2750
     ],
@@ -80,27 +96,19 @@
     [
       "Michelle Brady",
       1275
-    ],
-    [
-      "Blake Ladd",
-      10000
-    ],
-    [
-      "Chad Richart",
-      6500
     ]
   ],
   "OPPS": [
+    "Michelle Brady",
     "Oscar Tavares",
     "Liam Bayly",
     "Brendan Welsh",
-    "Chad Richart",
-    "Tan Gangani"
+    "Chad Richart"
   ],
   "TOP": [
     [
       "Dustin Stenta",
-      83250
+      86375
     ],
     [
       "Mark Hammonds",
@@ -115,14 +123,14 @@
       45000
     ],
     [
-      "William Zalstein",
-      36450
+      "Kathy Dowdy",
+      42841
     ]
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 219304,
-    "value": 1180696,
+    "toGo": 192588,
+    "value": 1207412,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
