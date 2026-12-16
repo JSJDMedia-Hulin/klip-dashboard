@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1149771,
+  "GAUGE_VALUE": 1153271,
   "COLLECTED": 1036190,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,24 +14,24 @@
       6200
     ],
     [
-      "Scott Busenbark",
-      3500
+      "Lori Zapata",
+      5500
     ],
     [
-      "Lori Zapata",
-      2000
+      "Scott Busenbark",
+      3500
     ]
   ],
-  "DAILY_TOTAL": 56700,
+  "DAILY_TOTAL": 60200,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 411621,
+      "value": 415121,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 210871,
+      "value": 214371,
       "accent": "#a77bff"
     },
     {
@@ -41,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lori Zapata",
+      3500
+    ],
     [
       "Scott Busenbark",
       3500
@@ -56,10 +60,6 @@
     [
       "Brittany Jackson",
       2200
-    ],
-    [
-      "Hart Probst",
-      45000
     ]
   ],
   "OPPS": [
@@ -93,8 +93,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 250229,
-    "value": 1149771,
+    "toGo": 246729,
+    "value": 1153271,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
