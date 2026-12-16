@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1174771,
+  "GAUGE_VALUE": 1176046,
   "COLLECTED": 1036190,
   "GOAL": 1400000,
   "DAILY": [
@@ -32,18 +32,22 @@
     [
       "Scott Busenbark",
       3500
+    ],
+    [
+      "Michelle Brady",
+      1275
     ]
   ],
-  "DAILY_TOTAL": 81700,
+  "DAILY_TOTAL": 82975,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 436621,
+      "value": 437896,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 235871,
+      "value": 237146,
       "accent": "#a77bff"
     },
     {
@@ -53,6 +57,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Michelle Brady",
+      1275
+    ],
     [
       "Blake Ladd",
       10000
@@ -68,18 +76,14 @@
     [
       "Lori Zapata",
       3500
-    ],
-    [
-      "Scott Busenbark",
-      3500
     ]
   ],
   "OPPS": [
+    "Chad Richart",
+    "Tan Gangani",
     "Jeremy Reynolds",
     "Michelle Brady",
-    "David Lusby",
-    "Stacey Anderson",
-    "Michelle Brady"
+    "David Lusby"
   ],
   "TOP": [
     [
@@ -105,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 225229,
-    "value": 1174771,
+    "toGo": 223954,
+    "value": 1176046,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
