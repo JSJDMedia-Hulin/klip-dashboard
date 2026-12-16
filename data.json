@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1176046,
+  "GAUGE_VALUE": 1180696,
   "COLLECTED": 1036190,
   "GOAL": 1400000,
   "DAILY": [
@@ -34,20 +34,32 @@
       3500
     ],
     [
+      "Tan Gangani",
+      2750
+    ],
+    [
       "Michelle Brady",
       1275
+    ],
+    [
+      "Lori Krueger",
+      950
+    ],
+    [
+      "Michelle Troupe",
+      950
     ]
   ],
-  "DAILY_TOTAL": 82975,
+  "DAILY_TOTAL": 87625,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 437896,
+      "value": 442546,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 237146,
+      "value": 241796,
       "accent": "#a77bff"
     },
     {
@@ -57,6 +69,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Tan Gangani",
+      2750
+    ],
+    [
+      "Lori Krueger",
+      950
+    ],
     [
       "Michelle Brady",
       1275
@@ -68,22 +88,14 @@
     [
       "Chad Richart",
       6500
-    ],
-    [
-      "David Lusby",
-      5000
-    ],
-    [
-      "Lori Zapata",
-      3500
     ]
   ],
   "OPPS": [
+    "Oscar Tavares",
+    "Liam Bayly",
+    "Brendan Welsh",
     "Chad Richart",
-    "Tan Gangani",
-    "Jeremy Reynolds",
-    "Michelle Brady",
-    "David Lusby"
+    "Tan Gangani"
   ],
   "TOP": [
     [
@@ -109,8 +121,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 223954,
-    "value": 1176046,
+    "toGo": 219304,
+    "value": 1180696,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
