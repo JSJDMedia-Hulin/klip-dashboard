@@ -1,13 +1,21 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1153271,
+  "GAUGE_VALUE": 1174771,
   "COLLECTED": 1036190,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Hart Probst",
       45000
+    ],
+    [
+      "Blake Ladd",
+      10000
+    ],
+    [
+      "Chad Richart",
+      6500
     ],
     [
       "Brittany Jackson",
@@ -18,20 +26,24 @@
       5500
     ],
     [
+      "David Lusby",
+      5000
+    ],
+    [
       "Scott Busenbark",
       3500
     ]
   ],
-  "DAILY_TOTAL": 60200,
+  "DAILY_TOTAL": 81700,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 415121,
+      "value": 436621,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 214371,
+      "value": 235871,
       "accent": "#a77bff"
     },
     {
@@ -42,24 +54,24 @@
   ],
   "LAST5": [
     [
+      "Blake Ladd",
+      10000
+    ],
+    [
+      "Chad Richart",
+      6500
+    ],
+    [
+      "David Lusby",
+      5000
+    ],
+    [
       "Lori Zapata",
       3500
     ],
     [
       "Scott Busenbark",
       3500
-    ],
-    [
-      "Brittany Jackson",
-      4000
-    ],
-    [
-      "Lori Zapata",
-      2000
-    ],
-    [
-      "Brittany Jackson",
-      2200
     ]
   ],
   "OPPS": [
@@ -79,12 +91,12 @@
       47000
     ],
     [
-      "Hart Probst",
-      45000
+      "David Lusby",
+      45500
     ],
     [
-      "David Lusby",
-      40500
+      "Hart Probst",
+      45000
     ],
     [
       "William Zalstein",
@@ -93,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 246729,
-    "value": 1153271,
+    "toGo": 225229,
+    "value": 1174771,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
