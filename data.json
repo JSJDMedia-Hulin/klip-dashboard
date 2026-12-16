@@ -2,67 +2,10 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 1093071,
-  "COLLECTED": 1011140,
+  "COLLECTED": 1009340,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Dustin Stenta",
-      60000
-    ],
-    [
-      "Mark Hammonds",
-      47000
-    ],
-    [
-      "David Lusby",
-      25500
-    ],
-    [
-      "William Zalstein",
-      21150
-    ],
-    [
-      "Brittany Jackson",
-      18225
-    ],
-    [
-      "Sara Williams",
-      6800
-    ],
-    [
-      "Michelle Troupe",
-      5950
-    ],
-    [
-      "Jeremy Reynolds",
-      5000
-    ],
-    [
-      "Mandy Corriea",
-      5000
-    ],
-    [
-      "Kathy Dowdy",
-      3950
-    ],
-    [
-      "Michelle Brady",
-      3000
-    ],
-    [
-      "Derek Rosenberg",
-      2500
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ],
-    [
-      "Brendan Welsh",
-      1275
-    ]
-  ],
-  "DAILY_TOTAL": 207850,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -80,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Brendan Welsh",
-      1275
-    ],
-    [
-      "Jeremy Reynolds",
-      5000
-    ],
-    [
-      "Michelle Brady",
-      3000
-    ],
-    [
-      "Brittany Jackson",
-      18225
-    ],
-    [
-      "Kathy Dowdy",
-      3950
-    ]
-  ],
-  "OPPS": [
-    "Hart Probst",
-    "Mandy Corriea",
-    "Mandy Corriea",
-    "Coleman Perret",
-    "Alan Zickefoose"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Dustin Stenta",
