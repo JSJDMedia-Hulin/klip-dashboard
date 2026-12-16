@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1211824,
+  "GAUGE_VALUE": 1217824,
   "COLLECTED": 1045190,
   "GOAL": 1400000,
   "DAILY": [
@@ -18,12 +18,12 @@
       10000
     ],
     [
-      "Chad Richart",
-      6500
+      "Brittany Jackson",
+      9700
     ],
     [
-      "Brittany Jackson",
-      6200
+      "Chad Richart",
+      6500
     ],
     [
       "Lori Zapata",
@@ -54,6 +54,10 @@
       2500
     ],
     [
+      "Mandy Corriea",
+      2500
+    ],
+    [
       "Michelle Brady",
       1275
     ],
@@ -62,16 +66,16 @@
       950
     ]
   ],
-  "DAILY_TOTAL": 118754,
+  "DAILY_TOTAL": 124754,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 473674,
+      "value": 479674,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 266674,
+      "value": 272674,
       "accent": "#a77bff"
     },
     {
@@ -81,6 +85,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Mandy Corriea",
+      2500
+    ],
+    [
+      "Brittany Jackson",
+      3500
+    ],
     [
       "Maddie Rife",
       2500
@@ -92,14 +104,6 @@
     [
       "Kathy Dowdy",
       20466
-    ],
-    [
-      "Dustin Stenta",
-      3125
-    ],
-    [
-      "Tan Gangani",
-      2750
     ]
   ],
   "OPPS": [
@@ -133,8 +137,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 188176,
-    "value": 1211824,
+    "toGo": 182176,
+    "value": 1217824,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
