@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1374324,
+  "GAUGE_VALUE": 1378824,
   "COLLECTED": 1142203,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Dustin Stenta",
       48000
+    ],
+    [
+      "Chad Richart",
+      4500
     ],
     [
       "Blake Ladd",
@@ -26,16 +30,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 58750,
+  "DAILY_TOTAL": 63250,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 636174,
+      "value": 640674,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 309174,
+      "value": 313674,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Chad Richart",
+      4500
+    ],
     [
       "Dustin Stenta",
       48000
@@ -60,10 +68,6 @@
     [
       "Brice Purkeypile",
       3000
-    ],
-    [
-      "Geoffrey Forneret",
-      2750
     ]
   ],
   "OPPS": [
@@ -97,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 25676,
-    "value": 1374324,
+    "toGo": 21176,
+    "value": 1378824,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
