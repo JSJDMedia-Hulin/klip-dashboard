@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1321324,
-  "COLLECTED": 1119074,
+  "GAUGE_VALUE": 1326324,
+  "COLLECTED": 1127378,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -12,13 +12,17 @@
     [
       "Geoffrey Forneret",
       2750
+    ],
+    [
+      "Mandy Corriea",
+      1500
     ]
   ],
-  "DAILY_TOTAL": 5750,
+  "DAILY_TOTAL": 7250,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 583174,
+      "value": 584674,
       "accent": "#38e1ff"
     },
     {
@@ -33,6 +37,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Mandy Corriea",
+      1500
+    ],
     [
       "Brice Purkeypile",
       3000
