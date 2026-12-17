@@ -1,10 +1,18 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1326324,
+  "GAUGE_VALUE": 1374324,
   "COLLECTED": 1127378,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Dustin Stenta",
+      48000
+    ],
+    [
+      "Blake Ladd",
+      3500
+    ],
     [
       "Brice Purkeypile",
       3000
@@ -18,25 +26,33 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 7250,
+  "DAILY_TOTAL": 58750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 584674,
+      "value": 636174,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 304174,
+      "value": 309174,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 279000,
+      "value": 327000,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Dustin Stenta",
+      48000
+    ],
+    [
+      "Blake Ladd",
+      3500
+    ],
     [
       "Mandy Corriea",
       1500
@@ -60,7 +76,7 @@
   "TOP": [
     [
       "Dustin Stenta",
-      86375
+      134375
     ],
     [
       "Sara Williams",
@@ -81,8 +97,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 78676,
-    "value": 1321324,
+    "toGo": 25676,
+    "value": 1374324,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
