@@ -4,85 +4,8 @@
   "GAUGE_VALUE": 1315574,
   "COLLECTED": 1104899,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Hart Probst",
-      45000
-    ],
-    [
-      "Alan Zickefoose",
-      37500
-    ],
-    [
-      "Sara Williams",
-      37500
-    ],
-    [
-      "Kathy Dowdy",
-      23591
-    ],
-    [
-      "Brittany Jackson",
-      16200
-    ],
-    [
-      "Blake Ladd",
-      10000
-    ],
-    [
-      "Geoffrey Forneret",
-      7750
-    ],
-    [
-      "Mandy Corriea",
-      7500
-    ],
-    [
-      "Chad Richart",
-      6500
-    ],
-    [
-      "Lori Zapata",
-      5500
-    ],
-    [
-      "David Lusby",
-      5000
-    ],
-    [
-      "Scott Busenbark",
-      3500
-    ],
-    [
-      "Michelle Brady",
-      3275
-    ],
-    [
-      "Dustin Stenta",
-      3125
-    ],
-    [
-      "Michelle Troupe",
-      2863
-    ],
-    [
-      "Tan Gangani",
-      2750
-    ],
-    [
-      "Maddie Rife",
-      2500
-    ],
-    [
-      "Juan Pena",
-      1500
-    ],
-    [
-      "Lori Krueger",
-      950
-    ]
-  ],
-  "DAILY_TOTAL": 222504,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -100,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Juan Pena",
-      1500
-    ],
-    [
-      "Mandy Corriea",
-      5000
-    ],
-    [
-      "Geoffrey Forneret",
-      2750
-    ],
-    [
-      "Brittany Jackson",
-      3000
-    ],
-    [
-      "Alan Zickefoose",
-      37500
-    ]
-  ],
-  "OPPS": [
-    "Derek Rosenberg",
-    "Oscar Tavares",
-    "Geoffrey Forneret",
-    "Stacey Anderson",
-    "Brittany Jackson"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Dustin Stenta",
