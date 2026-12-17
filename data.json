@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1381824,
+  "GAUGE_VALUE": 1383311,
   "COLLECTED": 1148585,
   "GOAL": 1400000,
   "DAILY": [
@@ -32,18 +32,22 @@
     [
       "Mandy Corriea",
       1500
+    ],
+    [
+      "Lilly Wang",
+      1487
     ]
   ],
-  "DAILY_TOTAL": 66250,
+  "DAILY_TOTAL": 67737,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 643674,
+      "value": 645161,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 316674,
+      "value": 318161,
       "accent": "#a77bff"
     },
     {
@@ -53,6 +57,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lilly Wang",
+      1487
+    ],
     [
       "Troy LoCoco",
       3000
@@ -68,10 +76,6 @@
     [
       "Blake Ladd",
       3500
-    ],
-    [
-      "Mandy Corriea",
-      1500
     ]
   ],
   "OPPS": [
@@ -105,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 218176,
-    "value": 1381824,
+    "toGo": 216689,
+    "value": 1383311,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
