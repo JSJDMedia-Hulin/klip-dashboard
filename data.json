@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1315574,
-  "COLLECTED": 1104899,
+  "GAUGE_VALUE": 1318324,
+  "COLLECTED": 1109674,
   "GOAL": 1400000,
   "DAILY": [],
   "DAILY_TOTAL": 0,
@@ -14,7 +14,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 298424,
+      "value": 304174,
       "accent": "#a77bff"
     },
     {
@@ -23,7 +23,16 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Brice Purkeypile",
+      3000
+    ],
+    [
+      "Geoffrey Forneret",
+      2750
+    ]
+  ],
   "OPPS": [
     "Coleman Perret",
     "Dustin Stenta",
@@ -53,8 +62,8 @@
   ],
   "BANNER": {
     "label": "To Go for Holiday Work From Home!",
-    "toGo": 84426,
-    "value": 1315574,
+    "toGo": 78676,
+    "value": 1321324,
     "goal": 1400000,
     "yellow": 1200000,
     "max": 1800000
