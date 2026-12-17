@@ -1,15 +1,24 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1318324,
+  "GAUGE_VALUE": 1321324,
   "COLLECTED": 1109674,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Brice Purkeypile",
+      3000
+    ],
+    [
+      "Geoffrey Forneret",
+      2750
+    ]
+  ],
+  "DAILY_TOTAL": 5750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 577424,
+      "value": 583174,
       "accent": "#38e1ff"
     },
     {
