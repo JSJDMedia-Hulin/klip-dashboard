@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1378824,
+  "GAUGE_VALUE": 1381824,
   "COLLECTED": 1145412,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,6 +22,10 @@
       3000
     ],
     [
+      "Troy LoCoco",
+      3000
+    ],
+    [
       "Geoffrey Forneret",
       2750
     ],
@@ -30,16 +34,16 @@
       1500
     ]
   ],
-  "DAILY_TOTAL": 63250,
+  "DAILY_TOTAL": 66250,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 640674,
+      "value": 643674,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 313674,
+      "value": 316674,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Troy LoCoco",
+      3000
+    ],
     [
       "Chad Richart",
       4500
@@ -64,10 +72,6 @@
     [
       "Mandy Corriea",
       1500
-    ],
-    [
-      "Brice Purkeypile",
-      3000
     ]
   ],
   "OPPS": [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 221176,
-    "value": 1378824,
+    "toGo": 218176,
+    "value": 1381824,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
