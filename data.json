@@ -1,13 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1383311,
+  "GAUGE_VALUE": 1386811,
   "COLLECTED": 1148585,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Dustin Stenta",
       48000
+    ],
+    [
+      "Mandy Corriea",
+      5000
     ],
     [
       "Chad Richart",
@@ -30,19 +34,15 @@
       2750
     ],
     [
-      "Mandy Corriea",
-      1500
-    ],
-    [
       "Lilly Wang",
       1487
     ]
   ],
-  "DAILY_TOTAL": 67737,
+  "DAILY_TOTAL": 71237,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 645161,
+      "value": 648661,
       "accent": "#38e1ff"
     },
     {
@@ -58,6 +58,10 @@
   ],
   "LAST5": [
     [
+      "Mandy Corriea",
+      3500
+    ],
+    [
       "Lilly Wang",
       1487
     ],
@@ -72,10 +76,6 @@
     [
       "Dustin Stenta",
       48000
-    ],
-    [
-      "Blake Ladd",
-      3500
     ]
   ],
   "OPPS": [
@@ -109,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 213189,
-    "value": 1386811,
+    "toGo": 141189,
+    "value": 1458811,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
