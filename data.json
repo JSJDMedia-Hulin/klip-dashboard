@@ -47,7 +47,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 318161,
+      "value": 321661,
       "accent": "#a77bff"
     },
     {
@@ -109,8 +109,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 216689,
-    "value": 1383311,
+    "toGo": 213189,
+    "value": 1386811,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
