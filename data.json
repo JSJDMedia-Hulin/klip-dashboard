@@ -51,7 +51,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 370436,
+      "value": 372936,
       "accent": "#a77bff"
     },
     {
@@ -61,6 +61,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lilly Wang",
+      2500
+    ],
     [
       "Mandy Corriea",
       2500
@@ -76,10 +80,6 @@
     [
       "Orlando Apodaca",
       2500
-    ],
-    [
-      "Troy LoCoco",
-      2000
     ]
   ],
   "OPPS": [
@@ -112,8 +112,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 48414,
-    "value": 1751586,
+    "toGo": 45914,
+    "value": 1754086,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
