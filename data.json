@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1646586,
-  "COLLECTED": 1190311,
+  "GAUGE_VALUE": 1649086,
+  "COLLECTED": 1199436,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -16,6 +16,10 @@
     [
       "William Zalstein",
       4500
+    ],
+    [
+      "Derek Rosenberg",
+      2500
     ],
     [
       "Orlando Apodaca",
@@ -34,11 +38,11 @@
       2000
     ]
   ],
-  "DAILY_TOTAL": 187775,
+  "DAILY_TOTAL": 190275,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 908436,
+      "value": 910936,
       "accent": "#38e1ff"
     },
     {
@@ -54,6 +58,10 @@
   ],
   "LAST5": [
     [
+      "Derek Rosenberg",
+      2500
+    ],
+    [
       "Oscar Tavares",
       2500
     ],
@@ -68,10 +76,6 @@
     [
       "Dustin Stenta",
       144000
-    ],
-    [
-      "Alex Wing",
-      2000
     ]
   ],
   "OPPS": [
