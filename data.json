@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1654086,
+  "GAUGE_VALUE": 1655586,
   "COLLECTED": 1204270,
   "GOAL": 1400000,
   "DAILY": [
@@ -44,18 +44,22 @@
     [
       "Troy LoCoco",
       2000
+    ],
+    [
+      "Lori Zapata",
+      1500
     ]
   ],
-  "DAILY_TOTAL": 195275,
+  "DAILY_TOTAL": 196775,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 915936,
+      "value": 917436,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 372936,
+      "value": 374436,
       "accent": "#a77bff"
     },
     {
@@ -117,8 +121,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 45914,
-    "value": 1754086,
+    "toGo": 44414,
+    "value": 1755586,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
