@@ -1,13 +1,13 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1495586,
+  "GAUGE_VALUE": 1641586,
   "COLLECTED": 1188311,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Dustin Stenta",
-      18000
+      162000
     ],
     [
       "Michelle Troupe",
@@ -20,27 +20,39 @@
     [
       "Alex Wing",
       2000
+    ],
+    [
+      "Troy LoCoco",
+      2000
     ]
   ],
-  "DAILY_TOTAL": 36775,
+  "DAILY_TOTAL": 182775,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 757436,
+      "value": 903436,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 358436,
+      "value": 360436,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 399000,
+      "value": 543000,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Troy LoCoco",
+      2000
+    ],
+    [
+      "Dustin Stenta",
+      144000
+    ],
     [
       "Alex Wing",
       2000
@@ -52,14 +64,6 @@
     [
       "Michelle Troupe",
       2500
-    ],
-    [
-      "William Zalstein",
-      4500
-    ],
-    [
-      "Michelle Troupe",
-      9775
     ]
   ],
   "OPPS": [
@@ -70,7 +74,7 @@
   "TOP": [
     [
       "Dustin Stenta",
-      152375
+      296375
     ],
     [
       "Alan Zickefoose",
@@ -90,10 +94,10 @@
     ]
   ],
   "BANNER": {
-    "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 104414,
-    "value": 1495586,
-    "goal": 1600000,
+    "label": "To Go for 21st to the 3rd Off!",
+    "toGo": 58414,
+    "value": 1741586,
+    "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
   },
