@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1458811,
+  "GAUGE_VALUE": 1471811,
   "COLLECTED": 1147111,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Dustin Stenta",
+      13000
+    ]
+  ],
+  "DAILY_TOTAL": 13000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 720661,
+      "value": 733661,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 321661,
+      "value": 334661,
       "accent": "#a77bff"
     },
     {
@@ -28,7 +33,7 @@
   "TOP": [
     [
       "Dustin Stenta",
-      134375
+      147375
     ],
     [
       "Alan Zickefoose",
@@ -49,8 +54,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 141189,
-    "value": 1458811,
+    "toGo": 128189,
+    "value": 1471811,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
