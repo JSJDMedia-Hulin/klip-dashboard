@@ -1,8 +1,8 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1641586,
-  "COLLECTED": 1188311,
+  "GAUGE_VALUE": 1646586,
+  "COLLECTED": 1190311,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -18,6 +18,14 @@
       4500
     ],
     [
+      "Orlando Apodaca",
+      2500
+    ],
+    [
+      "Oscar Tavares",
+      2500
+    ],
+    [
       "Alex Wing",
       2000
     ],
@@ -26,16 +34,16 @@
       2000
     ]
   ],
-  "DAILY_TOTAL": 182775,
+  "DAILY_TOTAL": 187775,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 903436,
+      "value": 908436,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 360436,
+      "value": 362936,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +53,14 @@
     }
   ],
   "LAST5": [
+    [
+      "Oscar Tavares",
+      2500
+    ],
+    [
+      "Orlando Apodaca",
+      2500
+    ],
     [
       "Troy LoCoco",
       2000
@@ -56,14 +72,6 @@
     [
       "Alex Wing",
       2000
-    ],
-    [
-      "Dustin Stenta",
-      5000
-    ],
-    [
-      "Michelle Troupe",
-      2500
     ]
   ],
   "OPPS": [
@@ -95,8 +103,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 58414,
-    "value": 1741586,
+    "toGo": 55914,
+    "value": 1744086,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
