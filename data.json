@@ -1,25 +1,33 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1471811,
+  "GAUGE_VALUE": 1486086,
   "COLLECTED": 1147111,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Dustin Stenta",
       13000
+    ],
+    [
+      "Michelle Troupe",
+      9775
+    ],
+    [
+      "William Zalstein",
+      4500
     ]
   ],
-  "DAILY_TOTAL": 13000,
+  "DAILY_TOTAL": 27275,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 733661,
+      "value": 747936,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 334661,
+      "value": 344436,
       "accent": "#a77bff"
     },
     {
@@ -30,11 +38,17 @@
   ],
   "LAST5": [
     [
+      "Michelle Troupe",
+      9775
+    ],
+    [
       "Dustin Stenta",
       13000
     ]
   ],
-  "OPPS": [],
+  "OPPS": [
+    "Maria Hamidi"
+  ],
   "TOP": [
     [
       "Dustin Stenta",
@@ -59,8 +73,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 128189,
-    "value": 1471811,
+    "toGo": 118414,
+    "value": 1481586,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
