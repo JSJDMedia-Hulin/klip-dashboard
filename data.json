@@ -16,18 +16,22 @@
     [
       "William Zalstein",
       4500
+    ],
+    [
+      "Alex Wing",
+      2000
     ]
   ],
-  "DAILY_TOTAL": 34775,
+  "DAILY_TOTAL": 36775,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 755436,
+      "value": 757436,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 356436,
+      "value": 358436,
       "accent": "#a77bff"
     },
     {
@@ -37,6 +41,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Alex Wing",
+      2000
+    ],
     [
       "Dustin Stenta",
       5000
@@ -52,10 +60,6 @@
     [
       "Michelle Troupe",
       9775
-    ],
-    [
-      "Dustin Stenta",
-      13000
     ]
   ],
   "OPPS": [
@@ -86,8 +90,8 @@
   ],
   "BANNER": {
     "label": "To Go for 23rd to the 3rd Off!",
-    "toGo": 106414,
-    "value": 1493586,
+    "toGo": 104414,
+    "value": 1495586,
     "goal": 1600000,
     "yellow": 1200000,
     "max": 1800000
