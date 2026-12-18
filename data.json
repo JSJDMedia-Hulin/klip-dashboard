@@ -2,7 +2,7 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 1654086,
-  "COLLECTED": 1199436,
+  "COLLECTED": 1204270,
   "GOAL": 1400000,
   "DAILY": [
     [
@@ -19,6 +19,10 @@
     ],
     [
       "Derek Rosenberg",
+      2500
+    ],
+    [
+      "Lilly Wang",
       2500
     ],
     [
@@ -42,11 +46,11 @@
       2000
     ]
   ],
-  "DAILY_TOTAL": 192775,
+  "DAILY_TOTAL": 195275,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 913436,
+      "value": 915936,
       "accent": "#38e1ff"
     },
     {
