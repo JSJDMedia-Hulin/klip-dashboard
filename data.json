@@ -1,48 +1,15 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1386811,
-  "COLLECTED": 1148585,
+  "GAUGE_VALUE": 1458811,
+  "COLLECTED": 1144611,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Dustin Stenta",
-      48000
-    ],
-    [
-      "Mandy Corriea",
-      5000
-    ],
-    [
-      "Chad Richart",
-      4500
-    ],
-    [
-      "Blake Ladd",
-      3500
-    ],
-    [
-      "Brice Purkeypile",
-      3000
-    ],
-    [
-      "Troy LoCoco",
-      3000
-    ],
-    [
-      "Geoffrey Forneret",
-      2750
-    ],
-    [
-      "Lilly Wang",
-      1487
-    ]
-  ],
-  "DAILY_TOTAL": 71237,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 648661,
+      "value": 720661,
       "accent": "#38e1ff"
     },
     {
@@ -52,43 +19,20 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 327000,
+      "value": 399000,
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Mandy Corriea",
-      3500
-    ],
-    [
-      "Lilly Wang",
-      1487
-    ],
-    [
-      "Troy LoCoco",
-      3000
-    ],
-    [
-      "Chad Richart",
-      4500
-    ],
-    [
-      "Dustin Stenta",
-      48000
-    ]
-  ],
-  "OPPS": [
-    "Troy LoCoco",
-    "Mandy Corriea",
-    "Armand Le Roux",
-    "Troy LoCoco",
-    "Lori Zapata"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Dustin Stenta",
       134375
+    ],
+    [
+      "Alan Zickefoose",
+      109500
     ],
     [
       "Sara Williams",
@@ -101,10 +45,6 @@
     [
       "David Lusby",
       45500
-    ],
-    [
-      "Hart Probst",
-      45000
     ]
   ],
   "BANNER": {
