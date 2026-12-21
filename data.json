@@ -1,17 +1,17 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1698761,
+  "GAUGE_VALUE": 1701261,
   "COLLECTED": 1257245,
   "GOAL": 1400000,
   "DAILY": [
     [
-      "Lori Zapata",
-      8100
+      "Sara Williams",
+      8450
     ],
     [
-      "Sara Williams",
-      5950
+      "Lori Zapata",
+      8100
     ],
     [
       "Troy LoCoco",
@@ -30,16 +30,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 27025,
+  "DAILY_TOTAL": 29525,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 27025,
+      "value": 29525,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 27025,
+      "value": 29525,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Sara Williams",
+      2500
+    ],
     [
       "Oscar Tavares",
       2500
@@ -64,27 +68,23 @@
     [
       "Lori Zapata",
       3000
-    ],
-    [
-      "Lori Zapata",
-      5100
     ]
   ],
   "OPPS": [
+    "Michelle Brady",
     "Derek Rosenberg",
     "Mandy Corriea",
     "Mandy Corriea",
-    "Troy LoCoco",
     "Troy LoCoco"
   ],
   "TOP": [
     [
-      "Lori Zapata",
-      8100
+      "Sara Williams",
+      8450
     ],
     [
-      "Sara Williams",
-      5950
+      "Lori Zapata",
+      8100
     ],
     [
       "Troy LoCoco",
@@ -101,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 1239,
-    "value": 1798761,
+    "toGo": -1261,
+    "value": 1801261,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
