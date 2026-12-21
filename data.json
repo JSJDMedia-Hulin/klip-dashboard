@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1707636,
+  "GAUGE_VALUE": 1713636,
   "COLLECTED": 1270828,
   "GOAL": 1400000,
   "DAILY": [
@@ -16,6 +16,10 @@
     [
       "Seth Dyson",
       7225
+    ],
+    [
+      "Jeremy Reynolds",
+      6000
     ],
     [
       "Troy LoCoco",
@@ -34,11 +38,11 @@
       2125
     ]
   ],
-  "DAILY_TOTAL": 35900,
+  "DAILY_TOTAL": 41900,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 35900,
+      "value": 41900,
       "accent": "#38e1ff"
     },
     {
@@ -54,6 +58,10 @@
   ],
   "LAST5": [
     [
+      "Jeremy Reynolds",
+      6000
+    ],
+    [
       "Michelle Brady",
       2125
     ],
@@ -68,10 +76,6 @@
     [
       "Oscar Tavares",
       2500
-    ],
-    [
-      "Sara Williams",
-      5950
     ]
   ],
   "OPPS": [
@@ -95,18 +99,18 @@
       7225
     ],
     [
-      "Troy LoCoco",
-      5000
+      "Jeremy Reynolds",
+      6000
     ],
     [
-      "Oscar Tavares",
-      2500
+      "Troy LoCoco",
+      5000
     ]
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -7636,
-    "value": 1807636,
+    "toGo": -13636,
+    "value": 1813636,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
