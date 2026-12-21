@@ -1,20 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1674236,
+  "GAUGE_VALUE": 1677211,
   "COLLECTED": 1215270,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Seth Dyson",
+      2975
+    ],
+    [
+      "Mandy Corriea",
+      2500
+    ]
+  ],
+  "DAILY_TOTAL": 5475,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 0,
+      "value": 5475,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 2500,
+      "value": 5475,
       "accent": "#a77bff"
     },
     {
@@ -34,11 +43,20 @@
     ]
   ],
   "OPPS": [],
-  "TOP": [],
+  "TOP": [
+    [
+      "Seth Dyson",
+      2975
+    ],
+    [
+      "Mandy Corriea",
+      2500
+    ]
+  ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 25764,
-    "value": 1774236,
+    "toGo": 22789,
+    "value": 1777211,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
