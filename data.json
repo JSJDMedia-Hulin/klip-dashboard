@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1677211,
+  "GAUGE_VALUE": 1685311,
   "COLLECTED": 1255120,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Lori Zapata",
+      8100
+    ],
     [
       "Seth Dyson",
       2975
@@ -14,16 +18,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 5475,
+  "DAILY_TOTAL": 13575,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 5475,
+      "value": 13575,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 5475,
+      "value": 13575,
       "accent": "#a77bff"
     },
     {
@@ -55,6 +59,10 @@
   ],
   "TOP": [
     [
+      "Lori Zapata",
+      8100
+    ],
+    [
       "Seth Dyson",
       2975
     ],
@@ -65,8 +73,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 22789,
-    "value": 1777211,
+    "toGo": 14689,
+    "value": 1785311,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
