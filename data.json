@@ -12,13 +12,17 @@
     [
       "Mandy Corriea",
       2500
+    ],
+    [
+      "Alan Zickefoose",
+      2000
     ]
   ],
-  "DAILY_TOTAL": 5475,
+  "DAILY_TOTAL": 7475,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 5475,
+      "value": 7475,
       "accent": "#38e1ff"
     },
     {
@@ -28,11 +32,15 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 0,
+      "value": 2000,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [
+    [
+      "Alan Zickefoose",
+      2000
+    ],
     [
       "Seth Dyson",
       2975
@@ -51,6 +59,10 @@
     [
       "Mandy Corriea",
       2500
+    ],
+    [
+      "Alan Zickefoose",
+      2000
     ]
   ],
   "BANNER": {
