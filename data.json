@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1671736,
+  "GAUGE_VALUE": 1674236,
   "COLLECTED": 1215270,
   "GOAL": 1400000,
   "DAILY": [],
@@ -14,7 +14,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 0,
+      "value": 2500,
       "accent": "#a77bff"
     },
     {
@@ -23,7 +23,16 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Seth Dyson",
+      2975
+    ],
+    [
+      "Mandy Corriea",
+      2500
+    ]
+  ],
   "OPPS": [],
   "TOP": [],
   "BANNER": {
