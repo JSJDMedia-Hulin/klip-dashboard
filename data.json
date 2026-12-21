@@ -1,13 +1,21 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1685311,
+  "GAUGE_VALUE": 1696261,
   "COLLECTED": 1255120,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Lori Zapata",
       8100
+    ],
+    [
+      "Sara Williams",
+      5950
+    ],
+    [
+      "Troy LoCoco",
+      5000
     ],
     [
       "Seth Dyson",
@@ -18,16 +26,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 13575,
+  "DAILY_TOTAL": 24525,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 13575,
+      "value": 24525,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 13575,
+      "value": 24525,
       "accent": "#a77bff"
     },
     {
@@ -38,29 +46,43 @@
   ],
   "LAST5": [
     [
+      "Mandy Corriea",
+      2500
+    ],
+    [
+      "Sara Williams",
+      5950
+    ],
+    [
+      "Troy LoCoco",
+      5000
+    ],
+    [
       "Lori Zapata",
       3000
     ],
     [
       "Lori Zapata",
       5100
-    ],
-    [
-      "Seth Dyson",
-      2975
-    ],
-    [
-      "Mandy Corriea",
-      2500
     ]
   ],
   "OPPS": [
+    "Mandy Corriea",
+    "Troy LoCoco",
     "Troy LoCoco"
   ],
   "TOP": [
     [
       "Lori Zapata",
       8100
+    ],
+    [
+      "Sara Williams",
+      5950
+    ],
+    [
+      "Troy LoCoco",
+      5000
     ],
     [
       "Seth Dyson",
@@ -73,8 +95,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 14689,
-    "value": 1785311,
+    "toGo": 3739,
+    "value": 1796261,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
