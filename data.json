@@ -1,128 +1,35 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1655586,
-  "COLLECTED": 1210770,
+  "GAUGE_VALUE": 1671736,
+  "COLLECTED": 1215270,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Dustin Stenta",
-      162000
-    ],
-    [
-      "Michelle Troupe",
-      12275
-    ],
-    [
-      "William Zalstein",
-      4500
-    ],
-    [
-      "Derek Rosenberg",
-      2500
-    ],
-    [
-      "Lilly Wang",
-      2500
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ],
-    [
-      "Orlando Apodaca",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ],
-    [
-      "Alex Wing",
-      2000
-    ],
-    [
-      "Troy LoCoco",
-      2000
-    ],
-    [
-      "Lori Zapata",
-      1500
-    ]
-  ],
-  "DAILY_TOTAL": 196775,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 917436,
+      "value": 0,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 374436,
+      "value": 0,
       "accent": "#a77bff"
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 543000,
+      "value": 0,
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Lori Zapata",
-      1500
-    ],
-    [
-      "Lilly Wang",
-      2500
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ],
-    [
-      "Derek Rosenberg",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ]
-  ],
-  "OPPS": [
-    "Troy LoCoco",
-    "Orlando Apodaca",
-    "Jeff Kitchen",
-    "Maddie Rife",
-    "Justin Vucina"
-  ],
-  "TOP": [
-    [
-      "Dustin Stenta",
-      296375
-    ],
-    [
-      "Alan Zickefoose",
-      109500
-    ],
-    [
-      "Sara Williams",
-      47250
-    ],
-    [
-      "Mark Hammonds",
-      47000
-    ],
-    [
-      "David Lusby",
-      45500
-    ]
-  ],
+  "LAST5": [],
+  "OPPS": [],
+  "TOP": [],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 44414,
-    "value": 1755586,
+    "toGo": 28264,
+    "value": 1771736,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
