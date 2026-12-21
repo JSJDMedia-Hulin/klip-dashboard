@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1701261,
+  "GAUGE_VALUE": 1705511,
   "COLLECTED": 1270828,
   "GOAL": 1400000,
   "DAILY": [
@@ -39,7 +39,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 29525,
+      "value": 33775,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Seth Dyson",
+      4250
+    ],
     [
       "Sara Williams",
       2500
@@ -64,10 +68,6 @@
     [
       "Troy LoCoco",
       5000
-    ],
-    [
-      "Lori Zapata",
-      3000
     ]
   ],
   "OPPS": [
@@ -101,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -1261,
-    "value": 1801261,
+    "toGo": -5511,
+    "value": 1805511,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
