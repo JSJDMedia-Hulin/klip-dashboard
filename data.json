@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1696261,
+  "GAUGE_VALUE": 1698761,
   "COLLECTED": 1255120,
   "GOAL": 1400000,
   "DAILY": [
@@ -14,28 +14,28 @@
       5950
     ],
     [
+      "Mandy Corriea",
+      5000
+    ],
+    [
       "Troy LoCoco",
       5000
     ],
     [
       "Seth Dyson",
       2975
-    ],
-    [
-      "Mandy Corriea",
-      2500
     ]
   ],
-  "DAILY_TOTAL": 24525,
+  "DAILY_TOTAL": 27025,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 24525,
+      "value": 27025,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 24525,
+      "value": 27025,
       "accent": "#a77bff"
     },
     {
@@ -81,22 +81,22 @@
       5950
     ],
     [
+      "Mandy Corriea",
+      5000
+    ],
+    [
       "Troy LoCoco",
       5000
     ],
     [
       "Seth Dyson",
       2975
-    ],
-    [
-      "Mandy Corriea",
-      2500
     ]
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": 3739,
-    "value": 1796261,
+    "toGo": 1239,
+    "value": 1798761,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
