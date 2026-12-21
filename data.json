@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1705511,
+  "GAUGE_VALUE": 1707636,
   "COLLECTED": 1270828,
   "GOAL": 1400000,
   "DAILY": [
@@ -28,18 +28,22 @@
     [
       "Oscar Tavares",
       2500
+    ],
+    [
+      "Michelle Brady",
+      2125
     ]
   ],
-  "DAILY_TOTAL": 33775,
+  "DAILY_TOTAL": 35900,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 33775,
+      "value": 35900,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 33775,
+      "value": 35900,
       "accent": "#a77bff"
     },
     {
@@ -49,6 +53,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Michelle Brady",
+      2125
+    ],
     [
       "Seth Dyson",
       4250
@@ -64,10 +72,6 @@
     [
       "Sara Williams",
       5950
-    ],
-    [
-      "Troy LoCoco",
-      5000
     ]
   ],
   "OPPS": [
@@ -101,8 +105,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -5511,
-    "value": 1805511,
+    "toGo": -7636,
+    "value": 1807636,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
