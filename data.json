@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1781586,
+  "GAUGE_VALUE": 1785086,
   "COLLECTED": 1281428,
   "GOAL": 1400000,
   "DAILY": [
@@ -18,20 +18,24 @@
       5950
     ],
     [
+      "Brittany Jackson",
+      3500
+    ],
+    [
       "Mark Hammonds",
       2000
     ]
   ],
-  "DAILY_TOTAL": 61950,
+  "DAILY_TOTAL": 65450,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 109850,
+      "value": 113350,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 58850,
+      "value": 62350,
       "accent": "#a77bff"
     },
     {
@@ -91,8 +95,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -81586,
-    "value": 1881586,
+    "toGo": -85086,
+    "value": 1885086,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
