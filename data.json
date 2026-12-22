@@ -1,53 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1713636,
+  "GAUGE_VALUE": 1719636,
   "COLLECTED": 1278928,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Sara Williams",
-      8450
-    ],
-    [
-      "Lori Zapata",
-      8100
-    ],
-    [
-      "Seth Dyson",
-      7225
-    ],
-    [
-      "Jeremy Reynolds",
-      6000
-    ],
-    [
-      "Troy LoCoco",
-      5000
-    ],
-    [
-      "Mandy Corriea",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ],
-    [
-      "Michelle Brady",
-      2125
-    ]
-  ],
-  "DAILY_TOTAL": 41900,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 41900,
+      "value": 47900,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 41900,
+      "value": 47900,
       "accent": "#a77bff"
     },
     {
@@ -56,35 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Jeremy Reynolds",
-      6000
-    ],
-    [
-      "Michelle Brady",
-      2125
-    ],
-    [
-      "Seth Dyson",
-      4250
-    ],
-    [
-      "Sara Williams",
-      2500
-    ],
-    [
-      "Oscar Tavares",
-      2500
-    ]
-  ],
-  "OPPS": [
-    "Michelle Brady",
-    "Lilly Wang",
-    "Dustin Stenta",
-    "Michelle Brady",
-    "Michelle Brady"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Sara Williams",
@@ -109,8 +49,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -13636,
-    "value": 1813636,
+    "toGo": -19636,
+    "value": 1819636,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
