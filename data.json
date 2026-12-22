@@ -1,15 +1,24 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1719636,
+  "GAUGE_VALUE": 1758636,
   "COLLECTED": 1278928,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Dustin Stenta",
+      19500
+    ],
+    [
+      "Seth Dyson",
+      19500
+    ]
+  ],
+  "DAILY_TOTAL": 39000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 47900,
+      "value": 86900,
       "accent": "#38e1ff"
     },
     {
@@ -19,13 +28,21 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 2000,
+      "value": 41000,
       "accent": "#ffb547"
     }
   ],
   "LAST5": [],
   "OPPS": [],
   "TOP": [
+    [
+      "Seth Dyson",
+      26725
+    ],
+    [
+      "Dustin Stenta",
+      19500
+    ],
     [
       "Sara Williams",
       8450
@@ -35,16 +52,8 @@
       8100
     ],
     [
-      "Seth Dyson",
-      7225
-    ],
-    [
       "Jeremy Reynolds",
       6000
-    ],
-    [
-      "Troy LoCoco",
-      5000
     ]
   ],
   "BANNER": {
