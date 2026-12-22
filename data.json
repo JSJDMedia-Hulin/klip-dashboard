@@ -1,7 +1,7 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1785086,
+  "GAUGE_VALUE": 1787586,
   "COLLECTED": 1281428,
   "GOAL": 1400000,
   "DAILY": [
@@ -22,20 +22,24 @@
       3500
     ],
     [
+      "Jeff Kitchen",
+      2500
+    ],
+    [
       "Mark Hammonds",
       2000
     ]
   ],
-  "DAILY_TOTAL": 65450,
+  "DAILY_TOTAL": 67950,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 113350,
+      "value": 115850,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 62350,
+      "value": 64850,
       "accent": "#a77bff"
     },
     {
@@ -45,6 +49,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Jeff Kitchen",
+      2500
+    ],
     [
       "Brittany Jackson",
       3500
@@ -60,13 +68,10 @@
     [
       "Troy LoCoco",
       5950
-    ],
-    [
-      "Dustin Stenta",
-      6000
     ]
   ],
   "OPPS": [
+    "Lilly Wang",
     "Dustin Stenta",
     "Dustin Stenta",
     "Dustin Stenta"
