@@ -72,6 +72,7 @@
   ],
   "OPPS": [
     "Lilly Wang",
+    "Lilly Wang",
     "Dustin Stenta",
     "Dustin Stenta",
     "Dustin Stenta"
@@ -100,8 +101,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -85086,
-    "value": 1885086,
+    "toGo": -87586,
+    "value": 1887586,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
