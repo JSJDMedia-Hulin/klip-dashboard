@@ -1,10 +1,14 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1795748,
+  "GAUGE_VALUE": 1811748,
   "COLLECTED": 1343153,
   "GOAL": 1400000,
   "DAILY": [
+    [
+      "Geoffrey Forneret",
+      16000
+    ],
     [
       "Sara Williams",
       6162
@@ -14,16 +18,16 @@
       2500
     ]
   ],
-  "DAILY_TOTAL": 8662,
+  "DAILY_TOTAL": 24662,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 127512,
+      "value": 143512,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 76512,
+      "value": 92512,
       "accent": "#a77bff"
     },
     {
@@ -33,6 +37,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Geoffrey Forneret",
+      16000
+    ],
     [
       "Lilly Wang",
       2500
@@ -55,22 +63,22 @@
       25500
     ],
     [
+      "Geoffrey Forneret",
+      16000
+    ],
+    [
       "Sara Williams",
       14612
     ],
     [
       "Troy LoCoco",
       10950
-    ],
-    [
-      "Lori Zapata",
-      8100
     ]
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -95748,
-    "value": 1895748,
+    "toGo": -111748,
+    "value": 1911748,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
