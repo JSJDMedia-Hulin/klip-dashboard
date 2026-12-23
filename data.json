@@ -1,25 +1,29 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1793248,
+  "GAUGE_VALUE": 1795748,
   "COLLECTED": 1335153,
   "GOAL": 1400000,
   "DAILY": [
     [
       "Sara Williams",
       6162
+    ],
+    [
+      "Lilly Wang",
+      2500
     ]
   ],
-  "DAILY_TOTAL": 6162,
+  "DAILY_TOTAL": 8662,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 125012,
+      "value": 127512,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 74012,
+      "value": 76512,
       "accent": "#a77bff"
     },
     {
@@ -29,6 +33,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Lilly Wang",
+      2500
+    ],
     [
       "Sara Williams",
       6162
@@ -59,8 +67,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -93248,
-    "value": 1893248,
+    "toGo": -95748,
+    "value": 1895748,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
