@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1787086,
+  "GAUGE_VALUE": 1793248,
   "COLLECTED": 1335153,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Sara Williams",
+      6162
+    ]
+  ],
+  "DAILY_TOTAL": 6162,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 118850,
+      "value": 125012,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 67850,
+      "value": 74012,
       "accent": "#a77bff"
     },
     {
@@ -40,12 +45,12 @@
       25500
     ],
     [
-      "Troy LoCoco",
-      10950
+      "Sara Williams",
+      14612
     ],
     [
-      "Sara Williams",
-      8450
+      "Troy LoCoco",
+      10950
     ],
     [
       "Lori Zapata",
