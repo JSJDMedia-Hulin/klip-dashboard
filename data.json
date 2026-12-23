@@ -1,45 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1787586,
+  "GAUGE_VALUE": 1787086,
   "COLLECTED": 1333153,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Seth Dyson",
-      28500
-    ],
-    [
-      "Dustin Stenta",
-      25500
-    ],
-    [
-      "Troy LoCoco",
-      5950
-    ],
-    [
-      "Brittany Jackson",
-      3500
-    ],
-    [
-      "Jeff Kitchen",
-      2500
-    ],
-    [
-      "Mark Hammonds",
-      2000
-    ]
-  ],
-  "DAILY_TOTAL": 67950,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 115850,
+      "value": 118850,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 64850,
+      "value": 67850,
       "accent": "#a77bff"
     },
     {
@@ -48,39 +23,12 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Jeff Kitchen",
-      2500
-    ],
-    [
-      "Brittany Jackson",
-      3500
-    ],
-    [
-      "Mark Hammonds",
-      2000
-    ],
-    [
-      "Seth Dyson",
-      3000
-    ],
-    [
-      "Troy LoCoco",
-      5950
-    ]
-  ],
-  "OPPS": [
-    "Lilly Wang",
-    "Lilly Wang",
-    "Dustin Stenta",
-    "Dustin Stenta",
-    "Dustin Stenta"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Seth Dyson",
-      35725
+      38725
     ],
     [
       "Dustin Stenta",
@@ -101,8 +49,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -87586,
-    "value": 1887586,
+    "toGo": -87086,
+    "value": 1887086,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
