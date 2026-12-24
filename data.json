@@ -2,23 +2,10 @@
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
   "GAUGE_VALUE": 1811748,
-  "COLLECTED": 1386288,
+  "COLLECTED": 1393838,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Geoffrey Forneret",
-      16000
-    ],
-    [
-      "Sara Williams",
-      6162
-    ],
-    [
-      "Lilly Wang",
-      2500
-    ]
-  ],
-  "DAILY_TOTAL": 24662,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -36,23 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Geoffrey Forneret",
-      16000
-    ],
-    [
-      "Lilly Wang",
-      2500
-    ],
-    [
-      "Sara Williams",
-      6162
-    ]
-  ],
-  "OPPS": [
-    "Aaron Allen"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Seth Dyson",
