@@ -1,20 +1,25 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1811748,
+  "GAUGE_VALUE": 1817748,
   "COLLECTED": 1469513,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Troy LoCoco",
+      6000
+    ]
+  ],
+  "DAILY_TOTAL": 6000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 0,
+      "value": 6000,
       "accent": "#38e1ff"
     },
     {
       "title": "Core Weekly Sales",
-      "value": 0,
+      "value": 6000,
       "accent": "#a77bff"
     },
     {
@@ -23,17 +28,27 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Troy LoCoco",
+      6000
+    ]
+  ],
   "OPPS": [
     "Armand Le Roux",
     "Armand Le Roux",
     "Dustin Stenta"
   ],
-  "TOP": [],
+  "TOP": [
+    [
+      "Troy LoCoco",
+      6000
+    ]
+  ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -111748,
-    "value": 1911748,
+    "toGo": -117748,
+    "value": 1917748,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
