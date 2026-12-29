@@ -4,13 +4,8 @@
   "GAUGE_VALUE": 1817748,
   "COLLECTED": 1469513,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Troy LoCoco",
-      6000
-    ]
-  ],
-  "DAILY_TOTAL": 6000,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -28,17 +23,8 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Troy LoCoco",
-      6000
-    ]
-  ],
-  "OPPS": [
-    "Armand Le Roux",
-    "Armand Le Roux",
-    "Dustin Stenta"
-  ],
+  "LAST5": [],
+  "OPPS": [],
   "TOP": [
     [
       "Troy LoCoco",
