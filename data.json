@@ -28,7 +28,7 @@
     },
     {
       "title": "Prog Weekly Sales",
-      "value": 0,
+      "value": 96000,
       "accent": "#ffb547"
     }
   ],
@@ -59,8 +59,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -117748,
-    "value": 1917748,
+    "toGo": -213748,
+    "value": 2013748,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
