@@ -1,15 +1,24 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1817748,
+  "GAUGE_VALUE": 1913748,
   "COLLECTED": 1733625,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Aaron Allen",
+      48000
+    ],
+    [
+      "Dustin Stenta",
+      48000
+    ]
+  ],
+  "DAILY_TOTAL": 96000,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 6000,
+      "value": 102000,
       "accent": "#38e1ff"
     },
     {
@@ -23,9 +32,26 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Aaron Allen",
+      48000
+    ],
+    [
+      "Dustin Stenta",
+      48000
+    ]
+  ],
   "OPPS": [],
   "TOP": [
+    [
+      "Aaron Allen",
+      48000
+    ],
+    [
+      "Dustin Stenta",
+      48000
+    ],
     [
       "Troy LoCoco",
       6000
