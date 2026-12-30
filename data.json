@@ -4,17 +4,8 @@
   "GAUGE_VALUE": 1913748,
   "COLLECTED": 1733625,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Aaron Allen",
-      48000
-    ],
-    [
-      "Dustin Stenta",
-      48000
-    ]
-  ],
-  "DAILY_TOTAL": 96000,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -32,16 +23,7 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Aaron Allen",
-      48000
-    ],
-    [
-      "Dustin Stenta",
-      48000
-    ]
-  ],
+  "LAST5": [],
   "OPPS": [],
   "TOP": [
     [
