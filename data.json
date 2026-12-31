@@ -19,7 +19,7 @@
     },
     {
       "title": "Core Weekly Sales",
-      "value": 6000,
+      "value": 11850,
       "accent": "#a77bff"
     },
     {
@@ -29,6 +29,10 @@
     }
   ],
   "LAST5": [
+    [
+      "Brittany Jackson",
+      2850
+    ],
     [
       "Brittany Jackson",
       3000
@@ -55,8 +59,8 @@
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -216748,
-    "value": 2016748,
+    "toGo": -219598,
+    "value": 2019598,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
