@@ -1,15 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1913748,
+  "GAUGE_VALUE": 1919598,
   "COLLECTED": 1768505,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Brittany Jackson",
+      5850
+    ]
+  ],
+  "DAILY_TOTAL": 5850,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 102000,
+      "value": 107850,
       "accent": "#38e1ff"
     },
     {
@@ -23,7 +28,12 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [],
+  "LAST5": [
+    [
+      "Brittany Jackson",
+      3000
+    ]
+  ],
   "OPPS": [],
   "TOP": [
     [
@@ -37,12 +47,16 @@
     [
       "Troy LoCoco",
       6000
+    ],
+    [
+      "Brittany Jackson",
+      5850
     ]
   ],
   "BANNER": {
     "label": "To Go for 21st to the 3rd Off!",
-    "toGo": -213748,
-    "value": 2013748,
+    "toGo": -216748,
+    "value": 2016748,
     "goal": 1800000,
     "yellow": 1200000,
     "max": 1800000
