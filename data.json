@@ -1,16 +1,11 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 1919598,
-  "COLLECTED": 1768505,
+  "GAUGE_VALUE": 0,
+  "COLLECTED": 0,
   "GOAL": 1400000,
-  "DAILY": [
-    [
-      "Brittany Jackson",
-      5850
-    ]
-  ],
-  "DAILY_TOTAL": 5850,
+  "DAILY": [],
+  "DAILY_TOTAL": 0,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
@@ -28,16 +23,7 @@
       "accent": "#ffb547"
     }
   ],
-  "LAST5": [
-    [
-      "Brittany Jackson",
-      2850
-    ],
-    [
-      "Brittany Jackson",
-      3000
-    ]
-  ],
+  "LAST5": [],
   "OPPS": [],
   "TOP": [
     [
@@ -63,7 +49,7 @@
     "value": 2019598,
     "goal": 1800000,
     "yellow": 1200000,
-    "max": 1800000
+    "max": 2000000
   },
   "GAUGE_YELLOW": 1644500,
   "COLLECTED_YELLOW": 1400000,
