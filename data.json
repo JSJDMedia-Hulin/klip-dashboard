@@ -1,15 +1,20 @@
 {
   "GAUGE_TARGET": 1644500,
   "GAUGE_MAX": 2058460,
-  "GAUGE_VALUE": 0,
+  "GAUGE_VALUE": 2750,
   "COLLECTED": 5100,
   "GOAL": 1400000,
-  "DAILY": [],
-  "DAILY_TOTAL": 0,
+  "DAILY": [
+    [
+      "Mandy Corriea",
+      2750
+    ]
+  ],
+  "DAILY_TOTAL": 2750,
   "KPIS": [
     {
       "title": "Company Weekly Sales",
-      "value": 107850,
+      "value": 110600,
       "accent": "#38e1ff"
     },
     {
@@ -41,6 +46,10 @@
     [
       "Brittany Jackson",
       5850
+    ],
+    [
+      "Mandy Corriea",
+      2750
     ]
   ],
   "BANNER": {
